@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ora-release" content="2.1">
+<meta name="ora-release" content="2.2">
 <title>ORA · Connected Living, Cyprus</title>
 <meta name="description" content="ORA – Odisho Residential Apartments. New, furnished and connected homes in Cyprus for professionals who work from anywhere, starting at Les Dunes, Aradippou.">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#EDEFF1">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D1322">
+<meta name="theme-color" content="#EDEFF1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ORA">
 <meta property="og:title" content="ORA · Connected Living, Cyprus">
@@ -15,31 +14,32 @@
 <meta property="og:url" content="https://www.ora.living/">
 <link rel="canonical" href="https://www.ora.living/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ORA – Odisho Residential Apartments","alternateName":"ORA","url":"https://www.ora.living/","email":"hello@ora.living","areaServed":"Cyprus","sameAs":["https://www.youtube.com/@ORAconnectedliving"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<meta property="og:image" content="https://www.ora.living/files/ora_share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Dunes in Aradippou, Larnaca, with the ORA mark">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="files/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="files/apple-touch-icon.png">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<a class="skip btn" href="#main">Skip to the content</a>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="top" id="top">
   <div class="wrap bar">
-    <a class="brand" href="#hero" aria-label="ORA home">
-      <svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#A7694B"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#627287"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#9C7C55"/></svg>
-      <b>ORA</b>
-    </a>
-    <nav class="main" id="nav" aria-label="Sections">
-      <a href="#lesdunes">Les Dunes</a><a href="#standard">Standard</a><a href="#cyprus">Cyprus</a><a href="#approach">Approach</a><a href="#oikos">Connected living</a><a href="#company">Company</a><a href="#partners">Partners</a><a href="lab/index.html">ORA LAB</a>
-    </nav>
+    <a class="brand" href="#hero" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#A7694B"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#627287"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#9C7C55"/></svg><b>ORA</b></a>
+    <nav class="main" id="nav" aria-label="Site"><a href="#lesdunes">Homes</a><a href="#standard">The ORA standard</a><a href="#oikos">Connected living</a><a href="#company">Company</a><a href="#partners">Partners</a><a href="lab/index.html">ORA LAB</a><a href="#contact">Contact</a></nav>
     <div class="end">
-      <a class="btn ghost" href="#contact">Contact</a>
+      <a class="btn gold" href="#contact"><span>Register<span class="opt"> your</span> interest</span></a>
       <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
     </div>
   </div>
 </header>
 
-<main>
+<main id="main">
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
@@ -47,10 +47,10 @@
         <div class="h-copy">
           <p class="kicker mono">Odisho Residential Apartments · Cyprus</p>
           <h1><span class="ln"><span>Connected living,</span></span><span class="ln"><span><em>Cyprus.</em></span></span></h1>
-          <p class="lede fade-in">Furnished homes for professionals who work from anywhere. New, ready to live in and ready to work from, from the first day.</p>
+          <p class="lede fade-in">New, furnished homes in Cyprus for professionals who work from anywhere. Ready to live in and to work from on the day you arrive. The first homes are due in early 2029.</p>
           <div class="ctas fade-in">
-            <a class="btn" href="#lesdunes">Our first homes: Les Dunes <span class="arr">→</span></a>
-            <a class="btn gold" href="#oikos">Connected living: OIKOS <span class="arr">→</span></a>
+            <a class="btn gold" href="#contact">Register your interest <span class="arr">→</span></a>
+            <a class="btn" href="#lesdunes">See our first homes <span class="arr">→</span></a>
           </div>
         </div>
         <figure class="h-art fade-in">
@@ -87,12 +87,12 @@
         <div class="txt rv">
           <p>Les Dunes is built by Naddaf Construction: two low-rise buildings around a shared pool, behind a controlled gate, with one and two-bedroom apartments and penthouses with roof terraces.</p>
           <p>ORA invests in new homes from established builders, so that every ORA home starts new, built to current standards. Both apartments will be furnished and connected to the ORA standard once they are delivered.</p>
-          <p class="note" style="margin:0">Renders of Blocks A and B: <a href="#builder" data-builder style="color:var(--gold)">Naddaf Construction</a>.</p>
+          <p class="note" style="margin:0">Renders of Blocks A and B: <a class="tl" href="#builder" data-builder>Naddaf Construction</a>.</p>
         </div>
         <div class="facts rv">
           <div><span class="mono">Builder</span><b>Naddaf Construction</b><small>a family builder since 1985</small></div>
           <div><span class="mono">Delivery</span><b>Early 2029</b><small>under construction</small></div>
-          <div><span class="mono">Energy class</span><b>A</b><small>new build</small></div>
+          <div><span class="mono">Energy class</span><b>A</b><small>as listed; to be confirmed by the builder</small></div>
           <div><span class="mono">Community</span><b>Gated, two buildings</b><small>controlled access, shared pool</small></div>
           <div><span class="mono">Homes</span><b>One and two bedrooms</b><small>penthouses with roof terraces</small></div>
           <div><span class="mono">Each apartment</span><b>Parking and storage</b><small>underground parking, a private storeroom</small></div>
@@ -107,20 +107,24 @@
         <div class="apt">
           <figure class="fplan rv">
             <img src="files/les_dunes_first_floor.jpg" alt="First-floor plan of Blocks A and B at Les Dunes, with apartments A104 and B105 in colour and the other flats greyed out" loading="lazy" decoding="async" width="1000" height="674">
-            <span class="hot" data-unit="a104" style="left:3.5%;top:14%;width:14%;height:30%"><b>A104</b></span>
-            <span class="hot" data-unit="b105" style="left:69%;top:9%;width:14%;height:31%"><b>B105</b></span>
+            <button type="button" class="hot" data-unit="a104" data-zoom="files/unit_a104.jpg" data-zoom-title="Apartment A104 · Block A" aria-label="Apartment A104, enlarge the plan" style="left:3.5%;top:14%;width:14%;height:30%"><b>A104</b></button>
+            <button type="button" class="hot" data-unit="b105" data-zoom="files/unit_b105.jpg" data-zoom-title="Apartment B105 · Block B" aria-label="Apartment B105, enlarge the plan" style="left:69%;top:9%;width:14%;height:31%"><b>B105</b></button>
             <figcaption class="mono">First floor · Blocks A and B</figcaption>
+            <button type="button" class="zoombtn mono" data-zoom="files/les_dunes_first_floor.jpg" data-zoom-title="First floor · Blocks A and B">Enlarge the plan</button>
           </figure>
           <div class="ucards">
-            <article class="ucard rv" data-unit="a104" tabindex="0"><img src="files/unit_a104.jpg" alt="Plan of apartment A104" loading="lazy" decoding="async" width="626" height="907">
+            <article class="ucard rv" data-unit="a104"><img src="files/unit_a104.jpg" alt="Plan of apartment A104" loading="lazy" decoding="async" width="626" height="907">
               <div><span class="mono">Block A · corner</span><h4>A104</h4>
-                <dl><div><dt>Interior</dt><dd>54.5 m²</dd></div><div><dt>Balcony</dt><dd>16.0 m²</dd></div><div><dt>Bedrooms</dt><dd>1</dd></div><div><dt>Bathrooms</dt><dd>1</dd></div></dl></div></article>
-            <article class="ucard rv" data-unit="b105" tabindex="0"><img src="files/unit_b105.jpg" alt="Plan of apartment B105" loading="lazy" decoding="async" width="626" height="907">
+                <dl><div><dt>Interior</dt><dd>54.5 m²</dd></div><div><dt>Balcony</dt><dd>16.0 m²</dd></div><div><dt>Bedrooms</dt><dd>1</dd></div><div><dt>Bathrooms</dt><dd>1</dd></div></dl>
+                <button type="button" class="zoombtn mono" data-zoom="files/unit_a104.jpg" data-zoom-title="Apartment A104 · Block A">Enlarge the plan</button></div></article>
+            <article class="ucard rv" data-unit="b105"><img src="files/unit_b105.jpg" alt="Plan of apartment B105" loading="lazy" decoding="async" width="626" height="907">
               <div><span class="mono">Block B · full-width balcony</span><h4>B105</h4>
-                <dl><div><dt>Interior</dt><dd>52.5 m²</dd></div><div><dt>Balcony</dt><dd>14.5 m²</dd></div><div><dt>Bedrooms</dt><dd>1</dd></div><div><dt>Bathrooms</dt><dd>1, walk-in shower</dd></div></dl></div></article>
+                <dl><div><dt>Interior</dt><dd>52.5 m²</dd></div><div><dt>Balcony</dt><dd>14.5 m²</dd></div><div><dt>Bedrooms</dt><dd>1</dd></div><div><dt>Bathrooms</dt><dd>1, walk-in shower</dd></div></dl>
+                <button type="button" class="zoombtn mono" data-zoom="files/unit_b105.jpg" data-zoom-title="Apartment B105 · Block B">Enlarge the plan</button></div></article>
           </div>
         </div>
         <p class="note">Plans from the builder's brochure. Areas may change with the as-built documents.</p>
+        <div class="ctas"><a class="btn" href="#contact">Tell me when these homes open <span class="arr">→</span></a></div>
       </div>
 
       <div class="sub">
@@ -159,7 +163,7 @@
           <div><b>700 m</b><p>Everything within this distance is zoned residential, rural-residential or green space. Schools and local shops are about 700 m to the west.</p></div>
           <div><b>140 m</b><p>To a wooded green zone, north-east of the site. No mapped watercourse lies within 600 m.</p></div>
           <div><b>1.6–2 km</b><p>To the nearest industrial and craft zones. No plan for a factory or data centre on or next to the site was found.</p></div>
-          <div><b>7 km</b><p>To Larnaca International Airport: close for travel and far enough to be quiet. No aircraft noise complaints are recorded in Aradippou.</p></div>
+          <div><b>7 km</b><p>To Larnaca International Airport: close for travel and far enough to be quiet. ORA's study found no record of aircraft noise complaints for Aradippou.</p></div>
         </div>
         <p class="note mono">From ORA's site study, November 2026</p>
       </div>
@@ -172,7 +176,7 @@
             <p>ORA does not sell apartments at Les Dunes. For availability, plans and prices, contact Naddaf Construction directly at Info@NaddafConstructionCyprus.com, and mention that ORA sent you.</p>
           </div>
           <div class="acts">
-            <a class="btn" href="https://naddafconstructioncyprus.com/les-dunes-construction/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=les_dunes" target="_blank" rel="noopener">Les Dunes on Naddaf's website <span class="arr">→</span></a>
+            <a class="btn" href="https://naddafconstructioncyprus.com/les-dunes-construction/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=les_dunes" target="_blank" rel="noopener">Les Dunes on Naddaf's website <span class="arr" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
             <a class="btn ghost" href="mailto:Info@NaddafConstructionCyprus.com?subject=Les%20Dunes%20enquiry%20%E2%80%93%20referred%20by%20ORA%20(ora.living)">Email Naddaf Construction</a>
           </div>
         </div>
@@ -185,14 +189,14 @@
     <div class="wrap">
       <div class="head">
         <div><p class="kicker mono"><i>B</i> Standard</p><h2>The ORA standard</h2></div>
-        <p class="lede">Every ORA home is bought new, then furnished and connected to one specification, so the place is ready to work from on the day you arrive.</p>
+        <p class="lede">Every ORA home is bought new, then furnished and connected to one specification, so that it is ready to work from on the day you arrive. The first homes are due in early 2029.</p>
       </div>
       <div class="std">
         <div class="feats">
-          <article class="feat rv"><svg viewBox="0 0 34 34"><rect x="5" y="7" width="24" height="15" rx="1"/><path d="M17 22v5M11 27h12"/></svg><h4>A workspace in every home</h4><p>Desk, monitor, printer and the basics, set up before you arrive.</p></article>
-          <article class="feat rv"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="11"/><path d="M12 17h10M17 12v10"/></svg><h4>One clear monthly price</h4><p>Rent, utilities and fibre broadband in a single figure, on leases of six to twelve months.</p></article>
-          <article class="feat rv"><svg viewBox="0 0 34 34"><circle cx="11" cy="13" r="4"/><circle cx="23" cy="13" r="4"/><path d="M4 27c1-5 4-7 7-7s6 2 7 7M16 27c1-5 4-7 7-7s6 2 7 7"/></svg><h4>A community of residents</h4><p>Resident events and introductions to the island's co-working and professional circles.</p></article>
-          <article class="feat rv"><svg viewBox="0 0 34 34"><path d="M6 20a11 11 0 0 1 22 0"/><rect x="4" y="19" width="5" height="8" rx="1"/><rect x="25" y="19" width="5" height="8" rx="1"/></svg><h4>Support that answers</h4><p>Responsive, technology-enabled resident support, from move-in to renewal.</p></article>
+          <article class="feat rv"><svg viewBox="0 0 34 34"><rect x="5" y="7" width="24" height="15" rx="1"/><path d="M17 22v5M11 27h12"/></svg><h3>A workspace in every home</h3><p>Desk, monitor, printer and the basics, set up before you arrive.</p></article>
+          <article class="feat rv"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="11"/><path d="M12 17h10M17 12v10"/></svg><h3>One clear monthly price</h3><p>Rent, utilities and fibre broadband in a single figure, on leases of six to twelve months.</p></article>
+          <article class="feat rv"><svg viewBox="0 0 34 34"><circle cx="11" cy="13" r="4"/><circle cx="23" cy="13" r="4"/><path d="M4 27c1-5 4-7 7-7s6 2 7 7M16 27c1-5 4-7 7-7s6 2 7 7"/></svg><h3>A community of residents</h3><p>As ORA's homes fill, residents will be introduced to each other and to the island's co-working and professional circles.</p></article>
+          <article class="feat rv"><svg viewBox="0 0 34 34"><path d="M6 20a11 11 0 0 1 22 0"/><rect x="4" y="19" width="5" height="8" rx="1"/><rect x="25" y="19" width="5" height="8" rx="1"/></svg><h3>Support that answers</h3><p>Responsive, technology-enabled resident support, from move-in to renewal.</p></article>
         </div>
         <aside class="incl night rv">
           <span class="mono" style="color:var(--gold)">In the monthly price</span>
@@ -202,13 +206,29 @@
             <li><i class="pin"></i>The ORA workspace: desk, monitor, printer and chair</li>
             <li><i class="pin"></i>Fibre broadband, connected before arrival</li>
             <li><i class="pin"></i>Utilities, in the same monthly figure</li>
-            <li><i class="pin"></i>Leases of six to twelve months</li>
           </ul>
+          <p class="note">Leases run from six to twelve months.</p>
         </aside>
       </div>
       <div class="who rv">
         <span class="mono">Who we house</span>
         <span class="chip">Digital nomads &amp; freelancers</span><span class="chip">Remote employees of international firms</span><span class="chip">Professionals relocating for work</span><span class="chip">EU citizens moving to Cyprus</span>
+      </div>
+
+      <div class="sub">
+        <div class="subhead">
+          <h3>Questions and answers</h3>
+          <p>What ORA can say today about renting one of its homes.</p>
+        </div>
+        <div class="faq rv">
+          <details><summary>When can I move in?</summary><p>ORA's first two homes, at Les Dunes, are due for delivery in early 2029. ORA will furnish and connect them to the ORA standard once they are delivered.</p></details>
+          <details><summary>Where are the first homes?</summary><p>At Les Dunes in Aradippou, on the northern edge of Larnaca, about 14 minutes by car from Larnaca Airport.</p></details>
+          <details><summary>What is included?</summary><p>Full furnishing with linen and kitchenware, the ORA workspace, fibre broadband and utilities, in one monthly figure.</p></details>
+          <details><summary>How long is a lease?</summary><p>Six to twelve months.</p></details>
+          <details><summary>What will it cost?</summary><p>ORA has not published prices yet.</p></details>
+          <details><summary>Can I buy an apartment from ORA?</summary><p>No. ORA does not sell apartments. The remaining apartments at Les Dunes are sold by the builder, Naddaf Construction.</p></details>
+        </div>
+        <div class="ctas"><a class="btn gold" href="#contact">Register your interest <span class="arr">→</span></a></div>
       </div>
     </div>
   </section>
@@ -238,9 +258,9 @@
       </div>
       <div class="track" id="track"><i></i></div>
       <div class="phases">
-        <article class="phase rv"><b>1</b><span class="mono">Foundation</span><h4>New homes in Larnaca</h4><p>Apartments bought from established builders during construction, starting with Les Dunes, furnished to the ORA standard and let from completion.</p></article>
-        <article class="phase rv"><b>2</b><span class="mono">Optimisation</span><h4>A stable, proven portfolio</h4><p>Completed homes refinanced with prudence, and further new-build purchases at good entry points.</p></article>
-        <article class="phase rv"><b>3</b><span class="mono">Growth</span><h4>New markets on the island</h4><p>Expansion into Cyprus's emerging areas, with capital recycled into higher-growth homes.</p></article>
+        <article class="phase rv"><b>1</b><span class="mono">Foundation</span><h3>New homes in Larnaca</h3><p>Apartments bought from established builders during construction, starting with Les Dunes, furnished to the ORA standard and let from completion.</p></article>
+        <article class="phase rv"><b>2</b><span class="mono">Optimisation</span><h3>A stable, proven portfolio</h3><p>Completed homes refinanced with prudence, and further new-build purchases at good entry points.</p></article>
+        <article class="phase rv"><b>3</b><span class="mono">Growth</span><h3>New markets on the island</h3><p>Expansion into Cyprus's emerging areas, with capital recycled into higher-growth homes.</p></article>
       </div>
       <div class="chips principles rv">
         <span class="chip">Conservative assumptions</span><span class="chip">Cash reserves at all times</span><span class="chip">No single home dominates the portfolio</span><span class="chip">Local legal and tax advisers</span>
@@ -286,7 +306,7 @@
       <div>
         <p class="kicker mono"><i>F</i> Company</p>
         <h2>A family company, built to last</h2>
-        <p class="lede">ORA – Odisho Residential Apartments is a family-owned company, registered in Cyprus in early 2026 with the support of <a href="#vasiliou" style="color:var(--gold)">Vasiliou Law</a>.</p>
+        <p class="lede">ORA – Odisho Residential Apartments is a family-owned company, registered in Cyprus in early 2026 with the support of <a class="tl" href="#vasiliou">Vasiliou Law</a>.</p>
         <p class="muted" style="margin-top:14px;max-width:52ch">ORA is owned and run by one family. Together, its founders have more than a hundred years of experience buying and managing property in the five countries below. ORA buys, furnishes and manages homes in Cyprus for professionals who live and work across borders, on conservative assumptions and one home at a time.</p>
         <div class="chips rv"><span class="chip">France</span><span class="chip">United Kingdom</span><span class="chip">Germany</span><span class="chip">Lebanon</span><span class="chip">Australia</span></div>
         <div class="founder rv"><span class="mono muted">Leadership</span><b>Ziad Daoud</b><span>Co-founder &amp; Managing Director</span></div>
@@ -327,14 +347,21 @@
     <div class="wrap">
       <div class="head">
         <div><p class="kicker mono"><i>G</i> Partners</p><h2>Work with us</h2></div>
-        <p class="lede">We work with the people who help professionals settle in Cyprus, and we reward every referral.</p>
+        <p class="lede">We work with the builders who create our homes and with the firms that help professionals settle in Cyprus.</p>
       </div>
-      <div class="kinds rv">
-        <div><b>Relocation services</b><span>Consultancies that move people and families to the island.</span></div>
-        <div><b>Corporate housing</b><span>Providers placing relocating employees.</span></div>
-        <div><b>Co-working spaces</b><span>Referrals both ways, with discounts for ORA residents.</span></div>
-        <div><b>Visa &amp; tax advisers</b><span>Firms advising on residency and tax.</span></div>
-        <div><b>Estate agents</b><span>Licensed agents, on commission-based referrals.</span></div>
+      <div class="labrow areas">
+        <div class="labcard area rv">
+          <span class="mono">For builders and developers</span>
+          <b>Building new homes in Cyprus?</b>
+          <p>ORA buys new apartments from established builders during construction, starting in the Larnaca district. ORA buys to hold: it furnishes each home and lets it itself.</p>
+          <a class="btn" href="mailto:hello@ora.living?subject=Development%20proposal&amp;body=Hello%20ORA%2C%0A%0AWe%20are%20building%20new%20homes%20in%20Cyprus%20and%20would%20like%20to%20present%20a%20development.%0A%0ACompany%3A%0ADevelopment%20and%20district%3A%0AExpected%20completion%3A%0A">Propose a development <span class="arr">→</span></a>
+        </div>
+        <div class="labcard area rv">
+          <span class="mono">For referral partners</span>
+          <b>Do you help people settle in Cyprus?</b>
+          <p>Relocation firms, corporate housing providers, co-working spaces, visa and tax advisers and licensed estate agents can refer residents to ORA. Write to ORA to discuss an arrangement.</p>
+          <a class="btn ghost" href="mailto:hello@ora.living?subject=Referral%20partnership%20with%20ORA&amp;body=Hello%20ORA%2C%0A%0AWe%20help%20people%20settle%20in%20Cyprus%20and%20would%20like%20to%20refer%20residents%20to%20ORA.%0A%0ACompany%3A%0AWhat%20we%20do%3A%0A">Become a referral partner <span class="arr">→</span></a>
+        </div>
       </div>
       <div class="sub">
         <div class="subhead">
@@ -350,7 +377,7 @@
               <p>Naddaf Group is a highly credible, long-standing developer for buyers looking for mid-tier, functional residential spaces. It is particularly appealing for international investors looking to safely deploy capital into the stable Cyprus real estate market while utilising structured, interest-free payment frameworks.</p>
               <p>Its other developments in the Larnaca district are Parkside Residence, delivered in 2025, Marina Residence, Marina Living and Park Avenue. Apartments at Les Dunes are sold by Naddaf directly.</p>
             </div>
-            <div class="foot"><span>Larnaca, Cyprus · Info@NaddafConstructionCyprus.com</span><a class="btn ghost" href="https://naddafconstructioncyprus.com/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=partners" target="_blank" rel="noopener">Visit Naddaf Construction <span class="arr">→</span></a></div>
+            <div class="foot"><span>Larnaca, Cyprus · Info@NaddafConstructionCyprus.com</span><a class="btn ghost" href="https://naddafconstructioncyprus.com/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=partners" target="_blank" rel="noopener">Visit Naddaf Construction <span class="arr" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a></div>
           </article>
           <article class="partner rv" id="vasiliou">
             <div class="ph-top"><div class="logo wide"><img src="files/vasiliou_logo.png" alt="Y. Vasiliou &amp; Co LLC, Advocates &amp; Legal Consultants" loading="lazy" decoding="async" width="1200" height="212"></div><span class="mono role">Legal support</span></div>
@@ -359,7 +386,7 @@
               <p>ORA's legal adviser in Cyprus. Vasiliou Law is a multidisciplinary law firm headquartered in Larnaca, founded by Yiannos Vasiliou. It advises on property acquisition and sale agreements, pre-purchase due diligence, Land Registry procedures, construction and tenancy contracts, corporate and commercial law, tax law, inheritance and estate administration, and Cyprus immigration and residency.</p>
               <p>One of the fastest-growing law firms in Cyprus, Vasiliou Law serves clients from private individuals to international companies, and works with a network of financial advisers, international law firms and banks so that clients have one point of contact. Working with them, ORA has come to value their responsiveness and clear communication, and their dedication and attention to every matter.</p>
             </div>
-            <div class="foot"><span>Pavlou Valdaseridi 2A, Floor 1, Larnaca 6018 · +357 24 727313</span><a class="btn ghost" href="https://www.vasiliou.law" target="_blank" rel="noopener">Visit Vasiliou Law <span class="arr">→</span></a></div>
+            <div class="foot"><span>Pavlou Valdaseridi 2A, Floor 1, Larnaca 6018 · +357 24 727313</span><a class="btn ghost" href="https://www.vasiliou.law" target="_blank" rel="noopener">Visit Vasiliou Law <span class="arr" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a></div>
           </article>
         </div>
       </div>
@@ -394,14 +421,21 @@
     <div class="wrap contact">
       <div>
         <p class="kicker mono">Contact</p>
-        <h2>Looking for a home, or a partner, in Cyprus?</h2>
-        <p class="lede">Write to us about ORA homes, about OIKOS for your building, or about working together on the island.</p>
+        <h2>Tell us what you are looking for</h2>
+        <p class="lede">ORA's first homes are due in early 2029. Register your interest and ORA will write to you when they open.</p>
+        <p class="note">Each line opens a ready message in your own mail app. ORA uses your address only to answer you and, if you ask, to tell you when homes open. <a class="tl" href="privacy/index.html">Read the privacy notice</a>.</p>
       </div>
       <ul class="ways">
-        <li><span class="mono">Write to ORA</span><div class="row"><code id="addr">hello@ora.living</code><button class="btn ghost" id="copy" type="button">Copy address</button><span class="mono" id="copied" aria-live="polite"></span></div></li>
-        <li><span class="mono">Watch</span><div class="row"><a class="big" href="https://www.youtube.com/@ORAconnectedliving" target="_blank" rel="noopener">ORA on YouTube · @ORAconnectedliving</a></div></li>
-        <li><span class="mono">Buying at Les Dunes</span><div class="row"><a class="big" href="https://naddafconstructioncyprus.com/les-dunes-construction/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=les_dunes" target="_blank" rel="noopener">Naddaf Construction, the builder →</a></div></li>
-        <li><span class="mono">Relocating to Cyprus</span><div class="row"><a class="big" href="https://www.vasiliou.law" target="_blank" rel="noopener">Vasiliou Law, our legal adviser →</a></div></li>
+        <li id="interest"><span class="mono">Looking for a home</span><div class="row"><a class="btn gold" href="mailto:hello@ora.living?subject=Register%20my%20interest%20in%20an%20ORA%20home&amp;body=Hello%20ORA%2C%0A%0APlease%20tell%20me%20when%20your%20first%20homes%20open.%0A%0AMy%20name%3A%0AWhen%20I%20would%20like%20to%20move%3A%0A">Register your interest <span class="arr">→</span></a></div></li>
+        <li><span class="mono">Builders and developers</span><div class="row"><a class="big" href="mailto:hello@ora.living?subject=Development%20proposal&amp;body=Hello%20ORA%2C%0A%0AWe%20are%20building%20new%20homes%20in%20Cyprus%20and%20would%20like%20to%20present%20a%20development.%0A%0ACompany%3A%0ADevelopment%20and%20district%3A%0AExpected%20completion%3A%0A">Propose a development →</a></div></li>
+        <li><span class="mono">Referral partners</span><div class="row"><a class="big" href="mailto:hello@ora.living?subject=Referral%20partnership%20with%20ORA&amp;body=Hello%20ORA%2C%0A%0AWe%20help%20people%20settle%20in%20Cyprus%20and%20would%20like%20to%20refer%20residents%20to%20ORA.%0A%0ACompany%3A%0AWhat%20we%20do%3A%0A">Become a referral partner →</a></div></li>
+        <li><span class="mono">OIKOS for your building</span><div class="row"><a class="big" href="mailto:hello@ora.living?subject=OIKOS%20enquiry&amp;body=Hello%20ORA%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20OIKOS%20for%20a%20building.%0A%0AThe%20building%2C%20in%20a%20few%20words%3A%0A">Ask about OIKOS →</a></div></li>
+        <li><span class="mono">Anything else</span><div class="row"><a class="big" id="addr" href="mailto:hello@ora.living">hello@ora.living</a><button class="btn ghost" id="copy" type="button">Copy address</button><span class="mono" id="copied" aria-live="polite"></span></div></li>
+        <li class="more"><span class="mono">Elsewhere</span><div class="row">
+          <a href="https://www.youtube.com/@ORAconnectedliving" target="_blank" rel="noopener">ORA on YouTube <span aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
+          <a href="https://naddafconstructioncyprus.com/les-dunes-construction/?utm_source=ora.living&amp;utm_medium=referral&amp;utm_campaign=les_dunes" target="_blank" rel="noopener">Buying at Les Dunes: Naddaf Construction <span aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
+          <a href="https://www.vasiliou.law" target="_blank" rel="noopener">Relocating to Cyprus: Vasiliou Law <span aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
+        </div></li>
       </ul>
     </div>
   </section>
@@ -414,10 +448,10 @@
         <a class="brand" href="index.html" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#C98C6A"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#94A1B1"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#C9A87E"/></svg><b>ORA</b></a>
         <p>Odisho Residential Apartments. New, furnished and connected homes in Cyprus for professionals who work from anywhere.</p>
       </div>
-      <div><h4>Real estate</h4><ul><li><a href="index.html#lesdunes">Les Dunes</a></li><li><a href="index.html#standard">The ORA standard</a></li><li><a href="index.html#approach">Approach</a></li><li><a href="index.html#oikos">Connected living · OIKOS</a></li></ul></div>
-      <div><h4>ORA</h4><ul><li><a href="index.html#company">Company</a></li><li><a href="index.html#partners">Partners</a></li><li><a href="lab/index.html">ORA LAB</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+      <div><p class="fh">Real estate</p><ul><li><a href="index.html#lesdunes">Les Dunes</a></li><li><a href="index.html#standard">The ORA standard</a></li><li><a href="index.html#approach">Approach</a></li><li><a href="index.html#oikos">Connected living · OIKOS</a></li></ul></div>
+      <div><p class="fh">ORA</p><ul><li><a href="index.html#company">Company</a></li><li><a href="index.html#partners">Partners</a></li><li><a href="lab/index.html">ORA LAB</a></li><li><a href="index.html#contact">Contact</a></li><li><a href="privacy/index.html">Privacy notice</a></li></ul></div>
     </div>
-    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.1</span></div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.2</span></div>
   </div>
 </footer>
 
@@ -454,6 +488,10 @@
 
     <div class="b-foot"><span class="muted" style="font-size:14px">Renders of Blocks A and B: Naddaf Construction.</span><a class="btn ghost" href="#naddaf" data-close>Naddaf among our partners <span class="arr">→</span></a></div>
   </div>
+</dialog>
+<dialog class="dlg zoom" id="zoom" aria-label="Plan, enlarged">
+  <div class="dh mono"><span id="zoom-title">Plan</span><button class="x" type="button" aria-label="Close" data-close>×</button></div>
+  <div class="zoom-body"><img id="zoom-picture" src="" alt=""></div>
 </dialog>
 <script src="js/site.js"></script>
 </body>

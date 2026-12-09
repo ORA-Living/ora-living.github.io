@@ -1,4 +1,4 @@
-/* ORA site 2.0, shared by every page. Each part runs only where its elements exist.
+/* ORA site 2.2, shared by every page. Each part runs only where its elements exist.
    The solutions are data: a new solution is a new entry in SOLUTIONS.
    status 'Available' or 'In development'; art picks the drawing ('hub', or leave it out). */
 var SOLUTIONS = [
@@ -214,5 +214,21 @@ var SOLUTIONS = [
       const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
       out.textContent = 'Selected, press copy'; out.className = 'mono';
     }
+  });
+}
+
+// ── 8. plans: a marker or an "Enlarge the plan" button opens the picture at full size
+{
+  const zoom = document.getElementById('zoom');
+  if (zoom) document.addEventListener('click', event => {
+    const opener = event.target.closest('[data-zoom]');
+    if (!opener) return;
+    const picture = document.getElementById('zoom-picture');
+    const base = document.documentElement.dataset.base || '';
+    picture.src = base + opener.dataset.zoom;
+    picture.alt = 'Plan: ' + opener.dataset.zoomTitle;
+    document.getElementById('zoom-title').textContent = opener.dataset.zoomTitle;
+    zoom.showModal();
+    zoom.scrollTop = 0;
   });
 }
