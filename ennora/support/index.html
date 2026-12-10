@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ora-release" content="2.2">
+<meta name="ora-release" content="2.2.1">
 <title>ENNORA · Support</title>
-<meta name="description" content="Support for ENNORA.">
+<meta name="description" content="Support for ENNORA, published by ORA.">
 <meta name="theme-color" content="#EDEFF1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ORA">
 <meta property="og:title" content="ENNORA · Support">
-<meta property="og:description" content="Support for ENNORA.">
+<meta property="og:description" content="Support for ENNORA, published by ORA.">
 <meta property="og:url" content="https://www.ora.living/ennora/support/">
 <link rel="canonical" href="https://www.ora.living/ennora/support/">
 <meta name="robots" content="noindex">
@@ -23,6 +23,28 @@
 <link rel="icon" href="../../files/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../files/apple-touch-icon.png">
 <link rel="stylesheet" href="../../css/site.css">
+<style>
+/* ENNORA legal pages: the text sits in ORA's page, in ORA's tokens. Scoped to .ennora-legal. */
+.ennora-legal-band{padding-top:clamp(28px,4vw,56px)}
+.ennora-legal{max-width:760px;margin-top:clamp(22px,3vw,36px);font-size:16.5px;line-height:1.65;color:var(--ink)}
+.ennora-legal h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 8px}
+.ennora-legal h2{font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:0;margin:44px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+.ennora-legal h3{font-size:18px;line-height:1.3;font-weight:400;margin:24px 0 6px}
+.ennora-legal p,.ennora-legal li{margin:9px 0}
+.ennora-legal ul{list-style:disc;padding-left:22px;margin:9px 0}
+.ennora-legal ol{padding-left:22px;margin:9px 0}
+.ennora-legal .meta{color:var(--muted);margin:0 0 20px}
+.ennora-legal .summary{background:var(--bg-2);border-left:2px solid var(--terra);padding:14px 20px;margin:18px 0}
+.ennora-legal .scroll{overflow-x:auto;margin:14px 0}
+.ennora-legal table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+.ennora-legal th,.ennora-legal td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.ennora-legal th{background:var(--bg-2);font-weight:600}
+.ennora-legal a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.ennora-legal a:hover{color:var(--terra)}
+.ennora-legal nav ol{columns:2;column-gap:32px}
+.ennora-legal [id]{scroll-margin-top:96px}
+@media (max-width:640px){.ennora-legal nav ol{columns:1}.ennora-legal{font-size:16px}}
+</style>
 </head>
 <body>
 <a class="skip btn" href="#main">Skip to the content</a>
@@ -38,15 +60,34 @@
   </div>
 </header>
 <main id="main">
-  <section class="page-hero">
+  <section class="band ennora-legal-band">
     <div class="wrap">
       <p class="crumbs mono"><a href="../../index.html">ORA</a><span>/</span><span>ENNORA</span><span>/</span>Support</p>
-      <h1><span class="ln"><span>Support</span></span></h1>
-      <p class="lede">ENNORA, an app published by ORA – Odisho Residential Apartments, Cyprus.</p>
+      <div class="ennora-legal">
+<h1>ENNORA · Support</h1>
+
+<p>If something in ENNORA does not work as expected, or you have a question about your data, write to <a href="mailto:hello@ora.living">hello@ora.living</a>. ORA reads every message and answers by e-mail.</p>
+
+<p>To help us, please include:</p>
+
+<ul>
+  <li>the version of ENNORA, shown at the foot of Settings in the app;</li>
+  <li>your iPhone model and its iOS version;</li>
+  <li>what you were doing, what happened, and what you expected;</li>
+  <li>a screenshot, if you can.</li>
+</ul>
+
+<p>Please do not send test results or a child's details unless we ask for them.</p>
+
+<p>If you are testing the beta, you can also send feedback through TestFlight: take a screenshot in ENNORA and choose to share it as beta feedback, or open the TestFlight app and choose "Send Beta Feedback".</p>
+
+<p><strong>Your data.</strong> ENNORA keeps its data on your iPhone. You can save a copy with "Download my data" on the Account page, and remove it with "Delete everything" on the same page. Your rights are described in the privacy notice.</p>
+
+<p><a href="../privacy/index.html">Privacy notice</a> · <a href="../terms/index.html">Terms of use</a></p>
+
+<p>ENNORA is published by ORA - ODISHO RESIDENTIAL APARTMENTS LTD, registered in Cyprus under number HE 486829, registered office Pavlou Valdaseridi 2A, 1st floor, 6018 Larnaca, Cyprus.</p>
+</div>
     </div>
-  </section>
-  <section class="band alt" style="padding-top:clamp(36px,4vw,56px)">
-    <div class="wrap doc"><div class="notice rv"><span class="mono">Support</span><p>ENNORA is in development. Until the app is released and its support page is complete, questions about ENNORA can be sent to ORA.</p></div><h2>Write to ORA</h2><p>Send your question to <a href="mailto:hello@ora.living?subject=ENNORA%20support" style="color:var(--gold)">hello@ora.living</a>, with ENNORA in the subject line.</p><h2>About ENNORA</h2><p>ENNORA is an app from ORA LAB that measures intelligence across nine themes. It makes no medical claim and never diagnoses.</p></div>
   </section>
 </main>
 <footer class="night">
@@ -59,7 +100,7 @@
       <div><p class="fh">Real estate</p><ul><li><a href="../../index.html#lesdunes">Les Dunes</a></li><li><a href="../../index.html#standard">The ORA standard</a></li><li><a href="../../index.html#approach">Approach</a></li><li><a href="../../index.html#oikos">Connected living · OIKOS</a></li></ul></div>
       <div><p class="fh">ORA</p><ul><li><a href="../../index.html#company">Company</a></li><li><a href="../../index.html#partners">Partners</a></li><li><a href="../../lab/index.html">ORA LAB</a></li><li><a href="../../index.html#contact">Contact</a></li><li><a href="../../privacy/index.html">Privacy notice</a></li></ul></div>
     </div>
-    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.2</span></div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.2.1</span></div>
   </div>
 </footer>
 <script src="../../js/site.js"></script>
