@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.ora.living/</loc></url>
-  <url><loc>https://www.ora.living/lab/</loc></url>
+  <url><loc>https://www.ora.living/ora-lab/</loc></url>
+  <url><loc>https://www.ora.living/ora-lab/oikos/</loc></url>
+  <url><loc>https://www.ora.living/ora-lab/ennora/</loc></url>
   <url><loc>https://www.ora.living/privacy/</loc></url>
 </urlset>
