@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ora-release" content="2.4">
-<title>ENNORA – Privacy Policy</title>
+<meta name="ora-release" content="2.4.1">
+<title>ENNORA · Privacy notice</title>
 <meta name="description" content="How ENNORA, published by ORA, handles personal data.">
 <meta name="theme-color" content="#EDEFF1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ORA">
-<meta property="og:title" content="ENNORA – Privacy Policy">
+<meta property="og:title" content="ENNORA · Privacy notice">
 <meta property="og:description" content="How ENNORA, published by ORA, handles personal data.">
 <meta property="og:url" content="https://www.ora.living/ennora/privacy/">
 <link rel="canonical" href="https://www.ora.living/ennora/privacy/">
@@ -44,6 +44,17 @@
 .ennora-legal nav ol{columns:2;column-gap:32px}
 .ennora-legal [id]{scroll-margin-top:96px}
 @media (max-width:640px){.ennora-legal nav ol{columns:1}.ennora-legal{font-size:16px}}
+
+/* 2.4.1: taller contents links, and a focusable scroller with a cue for the wide table. */
+.ennora-legal nav li{margin:0}
+.ennora-legal nav li a{display:inline-block;padding-block:11px}
+.ennora-legal .scroll{background:
+  linear-gradient(to right,var(--bg) 40%,transparent) left center/36px 100% no-repeat local,
+  linear-gradient(to left,var(--bg) 40%,transparent) right center/36px 100% no-repeat local,
+  linear-gradient(to right,rgba(19,26,43,.16),transparent) left center/14px 100% no-repeat scroll,
+  linear-gradient(to left,rgba(19,26,43,.16),transparent) right center/14px 100% no-repeat scroll}
+.ennora-legal .scroll:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (max-width:700px){.ennora-legal .scroll::before{content:"\2192";display:block;text-align:right;font:500 16px/1 var(--f-mono);color:var(--muted);padding:0 4px 6px}}
 </style>
 </head>
 <body>
@@ -54,7 +65,7 @@
     <a class="brand" href="../../index.html" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#A7694B"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#627287"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#9C7C55"/></svg><b>ORA</b></a>
     <nav class="main" id="nav" aria-label="Site"><a href="../../index.html#lesdunes">Homes</a><a href="../../index.html#standard">The ORA standard</a><a href="../../index.html#oikos">Connected living</a><a href="../../index.html#company">Company</a><a href="../../index.html#partners">Partners</a><a href="../../ora-lab/index.html">ORA LAB</a><a href="../../index.html#contact">Contact</a></nav>
     <div class="end">
-      <a class="btn gold" href="../../index.html#contact"><span>Register<span class="opt"> your</span> interest</span></a>
+      <a class="btn ghost" href="../support/index.html">Support</a>
       <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
     </div>
   </div>
@@ -62,10 +73,10 @@
 <main id="main">
   <section class="band ennora-legal-band">
     <div class="wrap">
-      <p class="crumbs mono"><a href="../../index.html">ORA</a><span>/</span><span>ENNORA</span><span>/</span>Privacy policy</p>
+      <p class="crumbs mono"><a href="../../index.html">ORA</a><span>/</span><span>ENNORA</span><span>/</span>Privacy notice</p>
       <div class="ennora-legal">
 
-<h1>ENNORA – Privacy Policy</h1>
+<h1>ENNORA · Privacy notice</h1>
 <p class="meta">Version 1.0 · Published 1 December 2026</p>
 <p>This policy is written in plain language for readers from 16 and for the parents of younger children.</p>
 
@@ -146,7 +157,7 @@
 <p>During the test phase, Apple's TestFlight may collect crash reports and feedback that testers choose to send, under Apple's terms, and ORA receives these. ORA receives no other data from the app.</p>
 
 <h2 id="table">4. Summary table</h2>
-<div class="scroll">
+<div class="scroll" tabindex="0" role="region" aria-labelledby="table">
 <table>
   <thead>
     <tr><th>Data</th><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th><th>Where it is and for how long</th></tr>
@@ -155,7 +166,7 @@
     <tr>
       <td>Username, year of birth, language</td>
       <td>To create your profile; to choose age-appropriate tests, comparison groups and text size</td>
-      <td>Performance of the contract with you, Art. 6(1)(b) (the Terms of Use)</td>
+      <td>Performance of the contract with you, Art. 6(1)(b) (the terms of use)</td>
       <td>On your device (and in your device backup, see 3.4), until you delete your profile or remove the app</td>
     </tr>
     <tr>
@@ -327,7 +338,7 @@ Tel. +357 22 818 456 · <a href="mailto:commissioner@dataprotection.gov.cy">comm
       <div><p class="fh">Real estate</p><ul><li><a href="../../index.html#lesdunes">Les Dunes</a></li><li><a href="../../index.html#standard">The ORA standard</a></li><li><a href="../../index.html#approach">Approach</a></li><li><a href="../../index.html#oikos">Connected living · OIKOS</a></li></ul></div>
       <div><p class="fh">ORA</p><ul><li><a href="../../index.html#company">Company</a></li><li><a href="../../index.html#partners">Partners</a></li><li><a href="../../ora-lab/index.html">ORA LAB</a></li><li><a href="../../index.html#contact">Contact</a></li><li><a href="../../privacy/index.html">Privacy notice</a></li></ul></div>
     </div>
-    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.4</span></div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.4.1</span></div>
   </div>
 </footer>
 <script src="../../js/site.js"></script>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ora-release" content="2.4">
+<meta name="ora-release" content="2.4.1">
 <title>ENNORA · Frequently asked questions</title>
 <meta name="description" content="Questions and answers about ENNORA, published by ORA.">
 <meta name="theme-color" content="#EDEFF1">
@@ -27,33 +27,60 @@
 /* ENNORA frequently asked questions: ORA's page, in ORA's tokens. Scoped to .ennora-faq. */
 .ennora-faq-band{padding-top:clamp(28px,4vw,56px)}
 .ennora-faq{max-width:820px;margin-top:clamp(22px,3vw,36px);font-size:16.5px;line-height:1.65;color:var(--ink)}
-.ennora-faq h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 8px}
-.ennora-faq .lede-line{color:var(--muted);margin:0 0 8px}
+.ennora-faq h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 12px}
+.ennora-faq .intro{color:var(--muted);margin:0 0 8px;max-width:62ch}
 .ennora-faq .tools{margin:26px 0 8px;padding:20px 0 4px;border-top:1px solid var(--line)}
 .ennora-faq .tools[hidden],.ennora-faq [hidden]{display:none !important}
-.ennora-faq .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.ennora-faq .chip{font:500 14px/1.2 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:9px 14px;cursor:pointer;min-height:40px;text-align:left;border-radius:0;box-shadow:none}
-.ennora-faq .chip:hover{border-color:var(--ink)}
-.ennora-faq .chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .ennora-faq .search label{display:block;font:500 14px/1.3 var(--f-body);margin:0 0 6px}
-.ennora-faq .search input{width:100%;max-width:520px;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:10px 12px;border-radius:0}
+.ennora-faq .search input{width:100%;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:10px 12px;min-height:44px;border-radius:0}
 .ennora-faq .count{color:var(--muted);font-size:15px;margin:10px 0 0}
-.ennora-faq .none{margin:14px 0 0}
+.ennora-faq .elsewhere{margin:6px 0 0}
+.ennora-faq .elsewhere button{all:unset;box-sizing:border-box;cursor:pointer;font:500 15px/1.4 var(--f-body);color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:10px 0;min-height:44px}
+.ennora-faq .elsewhere button:hover{color:var(--terra)}
+.ennora-faq .elsewhere button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ennora-faq .none{margin:10px 0 0}
+.ennora-faq .chips-frame{position:relative;margin:18px 0 0}
+.ennora-faq .chips{display:flex;flex-wrap:nowrap;gap:8px;margin:0 0 0 -3px;padding:3px 44px 3px 3px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.ennora-faq .chips::-webkit-scrollbar{display:none}
+.ennora-faq .chips-frame::after{content:"";position:absolute;top:0;right:0;bottom:0;width:44px;pointer-events:none;background:linear-gradient(to right,transparent,var(--bg) 85%)}
+.ennora-faq .chips-frame.at-end::after{display:none}
+.ennora-faq .chip{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;font:500 14px/1.25 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:8px 14px;min-height:44px;cursor:pointer;text-align:left;white-space:nowrap;border-radius:0;box-shadow:none;margin:0}
+.ennora-faq .chip .n{font:400 12px/1 var(--f-mono);color:var(--muted)}
+.ennora-faq .chip:hover{border-color:var(--ink);background:var(--bg-2)}
+.ennora-faq .chip:active{background:var(--bg-2)}
+.ennora-faq .chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ennora-faq .chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.ennora-faq .chip[aria-pressed="true"] .n{color:var(--surface);opacity:.75}
+@media (min-width:820px){
+  .ennora-faq .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:0;margin:0}
+  .ennora-faq .chips-frame::after{display:none}
+  .ennora-faq .chip{white-space:normal}
+}
 .ennora-faq h2{font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:0;margin:40px 0 6px;padding-top:16px;border-top:1px solid var(--line)}
 .ennora-faq h3{font-size:18px;line-height:1.35;font-weight:400;margin:0}
 .ennora-faq .item{border-bottom:1px solid var(--line)}
 .ennora-faq .item h3{padding:14px 0}
-.ennora-faq .item h3 button{all:unset;box-sizing:border-box;display:flex;gap:14px;justify-content:space-between;align-items:baseline;width:100%;cursor:pointer;font:inherit;color:inherit;line-height:inherit}
-.ennora-faq .item h3 button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ennora-faq.scripted .item h3{padding:0}
+.ennora-faq .item h3 button{all:unset;box-sizing:border-box;display:flex;gap:14px;justify-content:space-between;align-items:baseline;width:calc(100% + 24px);margin-inline:-12px;padding:14px 12px;min-height:52px;cursor:pointer;font:inherit;color:inherit;line-height:inherit}
+@media (hover:hover){.ennora-faq .item h3 button:hover{background:var(--bg-2)}}
+.ennora-faq .item h3 button:active{background:var(--bg-2)}
+.ennora-faq .item h3 button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .ennora-faq .item h3 button::after{content:"+";flex:none;font-family:var(--f-mono);color:var(--muted)}
 .ennora-faq .item h3 button[aria-expanded="true"]::after{content:"\2212"}
 .ennora-faq .answer{padding:0 0 14px}
+.ennora-faq.scripted .answer{padding-top:2px}
 .ennora-faq .answer p{margin:0 0 9px}
+.ennora-faq mark{background:none;color:inherit;box-shadow:inset 0 -2px 0 var(--terra)}
 .ennora-faq a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .ennora-faq a:hover{color:var(--terra)}
 .ennora-faq .foot-line{color:var(--muted);margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line)}
 .ennora-faq [id]{scroll-margin-top:96px}
-@media (max-width:640px){.ennora-faq{font-size:16px}.ennora-faq .chip{font-size:13.5px;padding:8px 12px}}
+@media (max-width:640px){.ennora-faq{font-size:16px}}
+@media print{
+  .ennora-faq .tools{display:none !important}
+  .ennora-faq .item[hidden],.ennora-faq .category[hidden],.ennora-faq .answer[hidden]{display:block !important}
+  .ennora-faq .item h3 button::after{content:none}
+}
 </style>
 </head>
 <body>
@@ -64,7 +91,7 @@
     <a class="brand" href="../../index.html" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#A7694B"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#627287"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#9C7C55"/></svg><b>ORA</b></a>
     <nav class="main" id="nav" aria-label="Site"><a href="../../index.html#lesdunes">Homes</a><a href="../../index.html#standard">The ORA standard</a><a href="../../index.html#oikos">Connected living</a><a href="../../index.html#company">Company</a><a href="../../index.html#partners">Partners</a><a href="../../ora-lab/index.html">ORA LAB</a><a href="../../index.html#contact">Contact</a></nav>
     <div class="end">
-      <a class="btn gold" href="../../index.html#contact"><span>Register<span class="opt"> your</span> interest</span></a>
+      <a class="btn ghost" href="../support/index.html">Support</a>
       <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
     </div>
   </div>
@@ -75,26 +102,30 @@
       <p class="crumbs mono"><a href="../../index.html">ORA</a><span>/</span><span>ENNORA</span><span>/</span>Frequently asked questions</p>
       <div class="ennora-faq" id="faq">
 <h1>ENNORA · Frequently asked questions</h1>
+<p class="intro">Short answers to the questions asked most about ENNORA. For anything else, write to <a href="mailto:hello@ora.living">hello@ora.living</a>.</p>
 <div class="tools" id="faq-tools" hidden>
-<div class="chips" role="group" aria-label="Show questions by category">
-<button type="button" class="chip" data-category="all" aria-pressed="true">All questions</button>
-<button type="button" class="chip" data-category="getting-started" aria-pressed="false">Getting started</button>
-<button type="button" class="chip" data-category="tests-and-themes" aria-pressed="false">Tests and themes</button>
-<button type="button" class="chip" data-category="results" aria-pressed="false">Results and the early IQ estimate</button>
-<button type="button" class="chip" data-category="children" aria-pressed="false">Children's profiles and supervision</button>
-<button type="button" class="chip" data-category="dexterity" aria-pressed="false">Dexterity games</button>
-<button type="button" class="chip" data-category="rewards" aria-pressed="false">Rewards (stars, tokens, streaks)</button>
-<button type="button" class="chip" data-category="privacy-and-data" aria-pressed="false">Privacy and data</button>
-<button type="button" class="chip" data-category="face-id-and-passcode" aria-pressed="false">Face ID and passcode</button>
-<button type="button" class="chip" data-category="beta" aria-pressed="false">Beta and TestFlight</button>
-<button type="button" class="chip" data-category="support" aria-pressed="false">Support</button>
-</div>
 <div class="search">
 <label for="faq-search">Search the questions and answers</label>
 <input type="search" id="faq-search" autocomplete="off" spellcheck="false" aria-describedby="faq-count">
 </div>
 <p class="count" id="faq-count" aria-live="polite">47 of 47 questions shown</p>
+<p class="elsewhere" id="faq-elsewhere" hidden><button type="button"></button></p>
 <p class="none" id="faq-none" hidden>No question matches. Try another word, or choose All questions.</p>
+<div class="chips-frame">
+<div class="chips" role="group" aria-label="Show questions by category">
+<button type="button" class="chip" data-category="all" aria-pressed="true"><span>All questions</span><span class="n" aria-hidden="true">47</span></button>
+<button type="button" class="chip" data-category="getting-started" aria-pressed="false"><span>Getting started</span><span class="n" aria-hidden="true">7</span></button>
+<button type="button" class="chip" data-category="tests-and-themes" aria-pressed="false"><span>Tests and themes</span><span class="n" aria-hidden="true">5</span></button>
+<button type="button" class="chip" data-category="results" aria-pressed="false"><span>Results and the early IQ estimate</span><span class="n" aria-hidden="true">6</span></button>
+<button type="button" class="chip" data-category="children" aria-pressed="false"><span>Children's profiles and supervision</span><span class="n" aria-hidden="true">8</span></button>
+<button type="button" class="chip" data-category="dexterity" aria-pressed="false"><span>Dexterity games</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="rewards" aria-pressed="false"><span>Rewards (stars, tokens, streaks)</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="privacy-and-data" aria-pressed="false"><span>Privacy and data</span><span class="n" aria-hidden="true">5</span></button>
+<button type="button" class="chip" data-category="face-id-and-passcode" aria-pressed="false"><span>Face ID and passcode</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="beta" aria-pressed="false"><span>Beta and TestFlight</span><span class="n" aria-hidden="true">4</span></button>
+<button type="button" class="chip" data-category="support" aria-pressed="false"><span>Support</span><span class="n" aria-hidden="true">3</span></button>
+</div>
+</div>
 </div>
 <section class="category" data-category="getting-started" aria-labelledby="category-getting-started">
 <h2 id="category-getting-started">Getting started</h2>
@@ -423,7 +454,7 @@
       <div><p class="fh">Real estate</p><ul><li><a href="../../index.html#lesdunes">Les Dunes</a></li><li><a href="../../index.html#standard">The ORA standard</a></li><li><a href="../../index.html#approach">Approach</a></li><li><a href="../../index.html#oikos">Connected living · OIKOS</a></li></ul></div>
       <div><p class="fh">ORA</p><ul><li><a href="../../index.html#company">Company</a></li><li><a href="../../index.html#partners">Partners</a></li><li><a href="../../ora-lab/index.html">ORA LAB</a></li><li><a href="../../index.html#contact">Contact</a></li><li><a href="../../privacy/index.html">Privacy notice</a></li></ul></div>
     </div>
-    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.4</span></div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.4.1</span></div>
   </div>
 </footer>
 <script src="../../js/site.js"></script>

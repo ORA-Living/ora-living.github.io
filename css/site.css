@@ -544,3 +544,8 @@ dialog.zoom{width:min(980px,calc(100% - 28px))}
 .crumbs a{display:inline-block;padding-block:14px;margin-block:-14px}
 .brand{min-height:44px}
 @media (max-width:640px){.mono{font-size:12px;letter-spacing:.1em}.fplan .hot b{font-size:11px}}
+
+/* 2.4.1: square focus ring; the 404 page starts where the other pages start on phones; space above the button of /lab/. */
+:focus-visible{border-radius:0}
+@media (max-width:640px){.nf{min-height:0;align-content:start}}
+.page-hero .lede+.acts{margin-top:20px}
