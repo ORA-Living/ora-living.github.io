@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr" data-base="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="ora-release" content="2.6">
+<title>ENNORA · Häufig gestellte Fragen</title>
+<meta name="description" content="Kurze Antworten auf die Fragen, die zu ENNORA am häufigsten gestellt werden. Für alles andere schreib an hello@ora.living.">
+<meta name="theme-color" content="#EDEFF1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ORA">
+<meta property="og:title" content="ENNORA · Häufig gestellte Fragen">
+<meta property="og:description" content="Kurze Antworten auf die Fragen, die zu ENNORA am häufigsten gestellt werden. Für alles andere schreib an hello@ora.living.">
+<meta property="og:url" content="https://www.ora.living/ennora/faq/de/">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://www.ora.living/ennora/faq/de/">
+<link rel="alternate" hreflang="en" href="https://www.ora.living/ennora/faq/">
+<link rel="alternate" hreflang="fr" href="https://www.ora.living/ennora/faq/fr/">
+<link rel="alternate" hreflang="ar" href="https://www.ora.living/ennora/faq/ar/">
+<link rel="alternate" hreflang="de" href="https://www.ora.living/ennora/faq/de/">
+<link rel="alternate" hreflang="x-default" href="https://www.ora.living/ennora/faq/">
+<meta name="robots" content="noindex">
+<meta property="og:image" content="https://www.ora.living/files/ora_share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Dunes in Aradippou, Larnaca, with the ORA mark">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../../files/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../files/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../css/site.css">
+<style>
+/* ENNORA frequently asked questions: ORA's page, in ORA's tokens. Scoped to .ennora-faq. The same rules serve
+   the four languages; the Arabic page reads from right to left, so the rules use start and end, not left and right. */
+.ennora-faq-band{padding-top:clamp(28px,4vw,56px)}
+.faq-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;max-width:820px}
+.faq-top .crumbs{margin:0}
+.faq-langs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 4px}
+.faq-langs li{margin:0;display:flex;align-items:center}
+.faq-langs a,.faq-langs span{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font:500 14px/1.3 var(--f-body);color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.faq-langs li:first-child a,.faq-langs li:first-child span{padding-inline-start:0}
+.faq-langs a:hover{color:var(--terra)}
+.faq-langs a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.faq-langs [aria-current="page"]{color:var(--muted);text-decoration:none}
+.ennora-faq{max-width:820px;margin-top:clamp(22px,3vw,36px);font-size:16.5px;line-height:1.65;color:var(--ink)}
+.ennora-faq h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 12px}
+.ennora-faq h1 .kicker{display:block;font:500 13px/1.4 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:#6B5130;margin:0 0 12px}
+.ennora-faq h1 .title-main{display:block}
+.ennora-faq .intro{color:var(--muted);margin:0 0 8px;max-width:62ch}
+.ennora-faq .review{margin:12px 0 4px;max-width:62ch;padding-inline-start:14px;border-inline-start:2px solid var(--gold);font-size:15px;color:var(--ink)}
+.ennora-faq .doc-links{margin:6px 0 0}
+.ennora-faq .doc-links li+li::before{content:none}
+.ennora-faq .doc-links li:not(:last-child)::after{content:"\00B7";color:var(--muted);padding:0 10px}
+.ennora-faq [hidden]{display:none !important}
+.ennora-faq .tools-label{margin:26px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
+.ennora-faq .tools-label label{display:block;font:500 14px/1.3 var(--f-body);margin:0 0 6px}
+.ennora-faq .tools-search input{width:100%;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:10px 12px;min-height:44px;border-radius:0;margin:0}
+.ennora-faq .tools-search input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.ennora-faq .chips-frame{position:relative;margin:14px 0 0}
+.ennora-faq .chips{display:flex;flex-wrap:nowrap;gap:8px;margin:0;margin-inline-start:-3px;padding:3px;padding-inline-end:44px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.ennora-faq .chips::-webkit-scrollbar{display:none}
+.ennora-faq .chips-frame::after{content:"";position:absolute;top:0;bottom:0;inset-inline-end:0;width:44px;pointer-events:none;background:linear-gradient(to right,transparent,var(--bg) 85%)}
+.ennora-faq:dir(rtl) .chips-frame::after{background:linear-gradient(to left,transparent,var(--bg) 85%)}
+.ennora-faq .chips-frame.at-end::after{display:none}
+.ennora-faq .chip{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;font:500 14px/1.25 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:8px 14px;min-height:44px;cursor:pointer;text-align:start;white-space:nowrap;border-radius:0;box-shadow:none;margin:0}
+.ennora-faq .chip .n{font:400 12px/1 var(--f-mono);color:var(--muted)}
+.ennora-faq .chip:hover{border-color:var(--ink);background:var(--bg-2)}
+.ennora-faq .chip:active{background:var(--bg-2)}
+.ennora-faq .chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ennora-faq .chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.ennora-faq .chip[aria-pressed="true"] .n{color:var(--surface);opacity:.75}
+@media (min-width:820px){
+  .ennora-faq .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:0;margin:0}
+  .ennora-faq .chips-frame::after{display:none}
+  .ennora-faq .chip{white-space:normal}
+}
+.ennora-faq .tools-status{margin:0 0 8px}
+.ennora-faq .count{color:var(--muted);font-size:15px;margin:12px 0 0}
+.ennora-faq .elsewhere{margin:6px 0 0}
+.ennora-faq .elsewhere button{all:unset;box-sizing:border-box;cursor:pointer;font:500 15px/1.4 var(--f-body);color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:10px 0;min-height:44px}
+.ennora-faq .elsewhere button:hover{color:var(--terra)}
+.ennora-faq .elsewhere button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ennora-faq .none{margin:10px 0 0}
+.ennora-faq h2{font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:0;margin:40px 0 6px;padding-top:16px;border-top:1px solid var(--line)}
+.ennora-faq h3{font-size:18px;line-height:1.35;font-weight:400;margin:0}
+.ennora-faq .item{border-bottom:1px solid var(--line)}
+.ennora-faq .item h3{padding:14px 0}
+.ennora-faq.scripted .item h3{padding:0}
+.ennora-faq .item h3 button{all:unset;box-sizing:border-box;display:flex;gap:14px;justify-content:space-between;align-items:baseline;width:calc(100% + 24px);margin-inline:-12px;padding:14px 12px;min-height:52px;cursor:pointer;font:inherit;color:inherit;line-height:inherit;text-align:start}
+@media (hover:hover){.ennora-faq .item h3 button:hover{background:var(--bg-2)}}
+.ennora-faq .item h3 button:active{background:var(--bg-2)}
+.ennora-faq .item h3 button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.ennora-faq .item h3 button::after{content:"+";flex:none;font-family:var(--f-mono);color:var(--muted)}
+.ennora-faq .item h3 button[aria-expanded="true"]::after{content:"\2212"}
+.ennora-faq .answer{padding:0 0 14px}
+.ennora-faq.scripted .answer{padding-top:2px}
+.ennora-faq .answer p{margin:0 0 9px}
+.ennora-faq mark{background:none;color:inherit;box-shadow:inset 0 -2px 0 var(--terra)}
+.ennora-faq a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.ennora-faq a:hover{color:var(--terra)}
+.ennora-faq .foot-line{color:var(--muted);margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.ennora-faq :is(.category,.item,h2){scroll-margin-top:calc(var(--faq-fixed-bottom,84px) + 12px)}
+@media (max-width:640px){.ennora-faq{font-size:16px}}
+
+/* Phones: the search box and the category row stay under the header while the questions scroll. Each is its own
+   sticky block, so that the whole fixed part stays within 120 px. On screens shorter than 640 px only the category
+   row stays. With scripts off these blocks are hidden, and every question and answer is shown. */
+@media screen and (max-width:819.98px){
+  .ennora-faq.scripted .tools-search{position:sticky;top:69px;z-index:21;background:var(--bg);padding:8px 0 6px;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
+  .ennora-faq.scripted .chips-frame{position:sticky;top:calc(69px + var(--faq-search-height,58px));z-index:20;background:var(--bg);margin:0;padding:0 0 8px;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax 0 -100vmax);border-bottom:1px solid transparent}
+  .ennora-faq.scripted .chips-frame.stuck{border-bottom-color:var(--line)}
+  .ennora-faq.scripted .tools-label{margin-top:18px;padding-top:16px}
+  .ennora-faq.scripted .count{margin-top:10px;font-size:14px}
+  .ennora-faq.scripted .elsewhere button{min-height:40px;padding:8px 0}
+}
+@media screen and (max-width:819.98px) and (max-height:639.98px){
+  .ennora-faq.scripted .tools-search{position:static;box-shadow:none;clip-path:none}
+  .ennora-faq.scripted .chips-frame{top:69px;padding-top:8px}
+}
+@media (prefers-reduced-motion:reduce){.ennora-faq *{scroll-behavior:auto !important}}
+
+/* Arabic: system Arabic typefaces after ORA's own, no letter spacing on Arabic text, a little more size and leading. */
+:root[lang="ar"]{--f-display:"Jost","SF Arabic","Geeza Pro","Noto Sans Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,"DejaVu Sans",sans-serif;--f-body:"Hanken Grotesk","SF Arabic","Geeza Pro","Noto Sans Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,"DejaVu Sans",Arial,sans-serif}
+:root[lang="ar"] .ennora-faq{font-size:17.5px;line-height:1.8}
+:root[lang="ar"] .ennora-faq :is(h1,h2,h3,.title-main){letter-spacing:0;line-height:1.35}
+:root[lang="ar"] .ennora-faq h1 .kicker{line-height:1.4}
+:root[lang="ar"] .faq-top .crumbs .here{letter-spacing:0;text-transform:none;font-family:var(--f-body);font-size:13px}
+:root[dir="rtl"] footer :is(p,li,span,a){unicode-bidi:plaintext}
+@media print{
+  .ennora-faq :is(.tools-label,.tools-search,.chips-frame,.tools-status){display:none !important}
+  .ennora-faq .item[hidden],.ennora-faq .category[hidden],.ennora-faq .answer[hidden]{display:block !important}
+  .ennora-faq .item h3 button::after{content:none}
+  .faq-langs{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip btn" href="#main" lang="en">Skip to the content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top" id="top" lang="en">
+  <div class="wrap bar">
+    <a class="brand" href="../../../index.html" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#A7694B"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#627287"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#9C7C55"/></svg><b>ORA</b></a>
+    <nav class="main" id="nav" aria-label="Site"><a href="../../../index.html#lesdunes">Homes</a><a href="../../../index.html#standard">The ORA standard</a><a href="../../../index.html#oikos">Connected living</a><a href="../../../index.html#company">Company</a><a href="../../../index.html#partners">Partners</a><a href="../../../ora-lab/index.html">ORA LAB</a><a href="../../../index.html#contact">Contact</a></nav>
+    <div class="end">
+      <a class="btn ghost" href="../../support/index.html" lang="de" hreflang="en">Support</a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="band ennora-faq-band">
+    <div class="wrap">
+      <div class="faq-top">
+      <p class="crumbs mono"><a href="../../../index.html" lang="en">ORA</a><span>/</span><span>ENNORA</span><span>/</span><span class="here">Häufig gestellte Fragen</span></p>
+      <nav class="faq-langs" aria-label="Languages" lang="en"><ul><li><a href="../index.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a></li><li><span aria-current="page" lang="de">Deutsch</span></li></ul></nav>
+      </div>
+      <div class="ennora-faq" id="faq">
+<h1><span class="kicker">ENNORA<span class="vh"> · </span></span><span class="title-main">Häufig gestellte Fragen</span></h1>
+<p class="intro">Kurze Antworten auf die Fragen, die zu ENNORA am häufigsten gestellt werden. Für alles andere schreib an <a href="mailto:hello@ora.living" dir="ltr">hello@ora.living</a>.</p>
+<p class="review">Diese Übersetzung wird noch geprüft. Wenn dir ein Satz falsch vorkommt, schreib an <a href="mailto:hello@ora.living" dir="ltr">hello@ora.living</a>.</p>
+<nav class="doc-links" aria-label="ENNORA pages" lang="en"><ul><li><span aria-current="page" lang="de">Häufig gestellte Fragen</span></li><li><a href="../../support/index.html" hreflang="en" lang="de">Support</a></li><li><a href="../../privacy/index.html" lang="en">Privacy notice</a></li><li><a href="../../terms/index.html" lang="en">Terms of use</a></li></ul></nav>
+<script type="application/json" id="faq-words">{"count": [{"text": "{shown} von {total} Fragen angezeigt"}], "elsewhere": [{"text": "1 Treffer in einer anderen Kategorie", "variable": "n", "min": 1, "max": 1}, {"text": "{n} Treffer in anderen Kategorien", "variable": "n", "min": 2, "max": null}]}</script>
+<div class="tools-label" hidden>
+<label for="faq-search">Fragen und Antworten durchsuchen</label>
+</div>
+<div class="tools-search" id="faq-tools" hidden>
+<input type="search" id="faq-search" autocomplete="off" spellcheck="false" aria-describedby="faq-count">
+</div>
+<div class="chips-frame" hidden>
+<div class="chips" role="group" aria-label="Show questions by category" lang="en">
+<button type="button" class="chip" data-category="all" aria-pressed="true" lang="de"><span>Alle Fragen</span><span class="n" aria-hidden="true">47</span></button>
+<button type="button" class="chip" data-category="getting-started" aria-pressed="false" lang="de"><span>Erste Schritte</span><span class="n" aria-hidden="true">7</span></button>
+<button type="button" class="chip" data-category="tests-and-themes" aria-pressed="false" lang="de"><span>Tests und Themen</span><span class="n" aria-hidden="true">5</span></button>
+<button type="button" class="chip" data-category="results" aria-pressed="false" lang="de"><span>Ergebnisse und frühe IQ-Schätzung</span><span class="n" aria-hidden="true">6</span></button>
+<button type="button" class="chip" data-category="children" aria-pressed="false" lang="de"><span>Kinderprofile und Begleitung</span><span class="n" aria-hidden="true">8</span></button>
+<button type="button" class="chip" data-category="dexterity" aria-pressed="false" lang="de"><span>Geschicklichkeitsspiele</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="rewards" aria-pressed="false" lang="de"><span>Belohnungen (Sterne, Token, Serien)</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="privacy-and-data" aria-pressed="false" lang="de"><span>Datenschutz und Daten</span><span class="n" aria-hidden="true">5</span></button>
+<button type="button" class="chip" data-category="face-id-and-passcode" aria-pressed="false" lang="de"><span>Face ID und Code</span><span class="n" aria-hidden="true">3</span></button>
+<button type="button" class="chip" data-category="beta" aria-pressed="false" lang="de"><span>Beta und TestFlight</span><span class="n" aria-hidden="true">4</span></button>
+<button type="button" class="chip" data-category="support" aria-pressed="false" lang="de"><span>Support</span><span class="n" aria-hidden="true">3</span></button>
+</div>
+</div>
+<div class="tools-status" hidden>
+<p class="count" id="faq-count" aria-live="polite">47 von 47 Fragen angezeigt</p>
+<p class="elsewhere" id="faq-elsewhere" hidden><button type="button"></button></p>
+<p class="none" id="faq-none" hidden>Keine passende Frage. Versuch es mit einem anderen Wort, oder wähle Alle Fragen.</p>
+</div>
+<section class="category" data-category="getting-started" aria-labelledby="category-getting-started">
+<h2 id="category-getting-started">Erste Schritte</h2>
+<div class="item" data-category="getting-started" id="question-1">
+<h3 class="question">1. Was ist ENNORA?</h3>
+<div class="answer" id="answer-1">
+<p>ENNORA ist eine iPhone-App mit kurzen Denktests und Spielen in zehn Themen der Fähigkeiten, gedacht zur Selbsterkenntnis und zum Vergnügen. Deine Ergebnisse bilden ein einziges Profil der zehn Themen und eine Bilanz, die mit dir wächst. ENNORA ist keine medizinische, psychologische oder klinische Untersuchung.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-2">
+<h3 class="question">2. Wer kann ein Profil anlegen?</h3>
+<div class="answer" id="answer-2">
+<p>Du musst mindestens 16 sein, um ein eigenes Profil anzulegen. Bei der Einrichtung wird nach deinem Geburtsjahr gefragt, und eine jüngere Person wird gebeten, sich von einem Elternteil oder Vormund als Kind im Bereich Familie hinzufügen zu lassen, wo Kinderprofile für das Alter von 7 bis 15 gedacht sind.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-3">
+<h3 class="question">3. Was muss ich angeben, um ein Profil anzulegen?</h3>
+<div class="answer" id="answer-3">
+<p>Du wählst einen Benutzernamen und gibst dein Geburtsjahr an, mit dem ENNORA die Tests an dein Alter anpasst. ENNORA fragt nicht nach deinem echten Namen, einer E-Mail-Adresse, deinem Standort oder deinen Kontakten, und es gibt keine Registrierung und kein Passwort. Bitte wähle einen Benutzernamen, der nicht dein echter Name ist. Um die Einrichtung abzuschließen, liest du die Nutzungsbedingungen und die Datenschutzerklärung bis zum Ende und akzeptierst sie.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-4">
+<h3 class="question">4. Kann ich meinen Benutzernamen oder mein Geburtsjahr ändern?</h3>
+<div class="answer" id="answer-4">
+<p>Ja. In den Einstellungen öffnen unter Konto die Zeilen deines Benutzernamens und deines Geburtsjahrs ein Fenster, in dem du sie ändern kannst. Ein neuer Benutzername folgt denselben Regeln wie bei der Einrichtung, und mit dem Geburtsjahr musst du 16 oder älter bleiben. Dein Verlauf bleibt erhalten, eine Änderung des Jahres gilt ab deinem nächsten Test, und frühere Ergebnisse werden nicht neu berechnet.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-5">
+<h3 class="question">5. Welche Sprachen nutzt ENNORA?</h3>
+<div class="answer" id="answer-5">
+<p>ENNORA gibt es auf Englisch, Französisch, Arabisch und Deutsch, und du kannst die Sprache in den Einstellungen unter „Sprache“ ändern. Auf Arabisch liest sich die ganze App von rechts nach links. Die Nutzungsbedingungen und die Datenschutzerklärung sind auf Englisch verfasst.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-6">
+<h3 class="question">6. Gibt es eine geführte Tour?</h3>
+<div class="answer" id="answer-6">
+<p>Ja. Die geführte Tour ist ein kurzer Übungstest mit Hinweisen bei jedem Schritt, und nichts davon wird gespeichert. Sie öffnet sich, wenn du die App zum ersten Mal nutzt, und du kannst sie mit „Geführte Tour wiederholen“ in den Einstellungen unter Hilfe erneut starten.</p>
+</div>
+</div>
+<div class="item" data-category="getting-started" id="question-7">
+<h3 class="question">7. Was bewirken „Kugel anzeigen“ und „Ennora herauskommen lassen“?</h3>
+<div class="answer" id="answer-7">
+<p>Die Kugel in der Mitte der Tab-Leiste ist Ennoras Zuhause und der Weg zu ihrer Hilfe, und Ennora kommt aus ihr heraus. In den Einstellungen blendet „Kugel anzeigen“ die Kugel ein oder aus, „Ennora herauskommen lassen“ legt fest, ob Ennora herauskommt, und Ennora kommt nur heraus, wenn beide eingeschaltet sind. Solange „Kugel anzeigen“ ausgeschaltet ist, erscheint „Ennora herauskommen lassen“ ausgeschaltet und ausgegraut und lässt sich nicht einschalten. Wenn du die Kugel wieder einschaltest, kehrt „Ennora herauskommen lassen“ zu dem Wert zurück, den es vorher hatte.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="tests-and-themes" aria-labelledby="category-tests-and-themes">
+<h2 id="category-tests-and-themes">Tests und Themen</h2>
+<div class="item" data-category="tests-and-themes" id="question-8">
+<h3 class="question">8. Was sind die zehn Themen?</h3>
+<div class="answer" id="answer-8">
+<p>Die Themen sind Logik, Zahlen, Raum, Geschick, Tempo, Gedächtnis, Sprache, Wissen, Urteilskraft und Kreativität, in fünf Familien rund um deine Konstellation gruppiert. Neun davon bilden die frühe IQ-Schätzung, und Geschick wird für sich gezeigt. Der Tab Lernen hat einen Leitfaden für jedes Thema, der sagt, was das Thema misst und wie sein Test abläuft, und Tipps gibt, die die Fähigkeit stärken.</p>
+</div>
+</div>
+<div class="item" data-category="tests-and-themes" id="question-9">
+<h3 class="question">9. Wie wird das Thema des Tages gewählt?</h3>
+<div class="answer" id="answer-9">
+<p>In Heute drehst du die Trommel, und sie hält auf einem deiner Themen an. Ein Dreh pro Tag ist kostenlos, und ein weiterer Dreh am selben Tag ist mit Token möglich.</p>
+</div>
+</div>
+<div class="item" data-category="tests-and-themes" id="question-10">
+<h3 class="question">10. Wie lange dauert ein Test, und ist er zeitlich begrenzt?</h3>
+<div class="answer" id="answer-10">
+<p>Die meisten Themen sind Tests mit 15 Fragen und einer Uhr von zehn Minuten, und du kannst zurückgehen und eine Antwort ändern. Tempo gibt sechs Sekunden pro Frage und geht von selbst weiter, Kreativität hat keine Uhr, und Gedächtnis und Geschick sind Spiele. Menschen ab 60 bekommen etwa 30 % mehr Zeit, und die Tests von Kindern bis 12 haben keine Uhr, außer in Tempo.</p>
+</div>
+</div>
+<div class="item" data-category="tests-and-themes" id="question-11">
+<h3 class="question">11. Kann ich ein Thema am selben Tag noch einmal machen?</h3>
+<div class="answer" id="answer-11">
+<p>Ja, mit „Ein Thema wiederholen“ unter der Schaltfläche + in Heute. Der erste Test eines Themas an einem Tag ist der, der für deine Konstellation zählt. Ein zweiter Test desselben Themas an diesem Tag ist eine Übungsrunde: Er wird im Logbuch gespeichert, bringt aber keine Token.</p>
+</div>
+</div>
+<div class="item" data-category="tests-and-themes" id="question-12">
+<h3 class="question">12. Was passiert, wenn ich einen Test vor dem Ende verlasse oder die App während eines Tests verlasse?</h3>
+<div class="answer" id="answer-12">
+<p>Wenn du einen Test vor dem Ende schließt, fragt die App zuerst nach, und ein verlassener Test wird nicht gespeichert und zählt nicht für die heutige Serie. Wenn du während eines Tests mit Uhr zu einer anderen App wechselst, läuft die Uhr weiter, und der Test sagt es dir, wenn du zurückkommst; ist die Zeit inzwischen abgelaufen, endet der Test mit den Antworten, die du gegeben hast. Wenn iOS ENNORA vor dem Ende eines Tests schließt, zählt dieser Test nicht, und die App sagt es beim nächsten Öffnen.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="results" aria-labelledby="category-results">
+<h2 id="category-results">Ergebnisse und frühe IQ-Schätzung</h2>
+<div class="item" data-category="results" id="question-13">
+<h3 class="question">13. Was zeigt ein Ergebnis?</h3>
+<div class="answer" id="answer-13">
+<p>Das Ergebnis eines Erwachsenen wird in Worten angegeben, von „Raum zum Wachsen“ bis „Eine klare Stärke“, mit einem Perzentil, das als erste Schätzung gekennzeichnet ist. Ein Fragentest zeigt außerdem, wie viele Antworten richtig waren. Das Perzentil vergleicht dein Ergebnis mit vorläufigen Mittelwerten, und ENNORA vergleicht nicht nach Altersgruppen.</p>
+</div>
+</div>
+<div class="item" data-category="results" id="question-14">
+<h3 class="question">14. Was ist die frühe IQ-Schätzung?</h3>
+<div class="answer" id="answer-14">
+<p>Die frühe IQ-Schätzung ordnet deine Ergebnisse auf der IQ-Skala ein, auf der 100 die Mitte ist, und der Wert bleibt zwischen 55 und 145. Sie beruht auf den neun Themen außer Geschick und erscheint, sobald sechs davon gemacht sind. Sie wird als Spanne gezeigt und als vorläufig gekennzeichnet.</p>
+</div>
+</div>
+<div class="item" data-category="results" id="question-15">
+<h3 class="question">15. Was sind die Ansichten Liste und Kacheln auf der Seite Frühe IQ-Schätzung?</h3>
+<div class="answer" id="answer-15">
+<p>Die Seite Frühe IQ-Schätzung zeigt die neun Themen, die in der Schätzung zählen, und der Schalter „Liste · Kacheln“ darüber zeigt sie als Liste oder als Kacheln. Die Liste gibt für jedes Thema Symbol, Name und Perzentil an, und die Kacheln geben jedem Thema eine Kachel in seiner eigenen Farbe, deren Größe seinem Perzentil folgt, sodass die stärksten Themen den meisten Platz einnehmen. Die Kacheln ergeben zusammen nicht die Schätzung, denn jedes Thema zählt darin gleich viel. Die Seite öffnet sich beim ersten Mal mit der Liste und danach mit der Ansicht, die du zuletzt gewählt hast.</p>
+</div>
+</div>
+<div class="item" data-category="results" id="question-16">
+<h3 class="question">16. Warum ist die Schätzung eine Spanne, und warum ändern sich meine Ergebnisse?</h3>
+<div class="answer" id="answer-16">
+<p>Die Mittelwerte hinter den Perzentilen sind vorläufig. Gedächtnis wird mit veröffentlichten Daten einer ähnlichen Merkspannen-Aufgabe verglichen, und die anderen Themen nutzen angenommene Mittelwerte, bis ENNORA eigene Ergebnisse hat. Deine Spanne wird mit jedem Test enger, und die Schätzung bewegt sich mit jedem neuen Ergebnis, bis die Mittelwerte endgültig sind. In Sprache, Wissen und Urteilskraft wirst du mit Menschen verglichen, die den Test in derselben Sprache machen.</p>
+</div>
+</div>
+<div class="item" data-category="results" id="question-17">
+<h3 class="question">17. Ist ENNORA ein klinischer Test oder ein zertifizierter IQ-Test?</h3>
+<div class="answer" id="answer-17">
+<p>Nein. ENNORA dient der Bildung und Unterhaltung, stellt keine Diagnosen, und seine frühe IQ-Schätzung ist kein zertifizierter IQ-Wert. Bitte nutze seine Ergebnisse nicht für Entscheidungen über Gesundheit, Schule, Arbeit oder rechtliche Fragen. Wenn du dir Sorgen um deine eigene Entwicklung, dein Lernen oder deine Gesundheit oder die eines Kindes machst, sprich bitte mit einer qualifizierten Fachperson.</p>
+</div>
+</div>
+<div class="item" data-category="results" id="question-18">
+<h3 class="question">18. Was sind die Konstellation und das Logbuch?</h3>
+<div class="answer" id="answer-18">
+<p>Deine Konstellation im Profil zeigt dein letztes Ergebnis in jedem Thema, einen Punkt pro Thema, mit den Themen in fünf Familien rund um den Ring. Das Logbuch bewahrt jeden Test auf, den du gemacht hast, und du kannst auf einen Test tippen, um ihn noch einmal zu lesen.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="children" aria-labelledby="category-children">
+<h2 id="category-children">Kinderprofile und Begleitung</h2>
+<div class="item" data-category="children" id="question-19">
+<h3 class="question">19. Können Kinder ENNORA nutzen?</h3>
+<div class="answer" id="answer-19">
+<p>Ja, mit einem Erwachsenen an ihrer Seite. Ein Elternteil oder Vormund fügt im Bereich Familie ein Kind mit einem Spitznamen und einem Geburtsjahr hinzu und bestätigt, Elternteil oder Vormund des Kindes zu sein; bis zu sechs Kinder können hinzugefügt werden, und ein Kind hat kein eigenes Konto. Vor jeder Sitzung bestätigt der Erwachsene „Ich bin bei diesem Kind und begleite diese Sitzung“. Bitte nutze einen Spitznamen, nicht den echten Namen des Kindes.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-20">
+<h3 class="question">20. Für welches Alter sind Kinderprofile gedacht?</h3>
+<div class="answer" id="answer-20">
+<p>Kinderprofile sind für Kinder von 7 bis 15 Jahren gedacht, und die Jahresliste in Familie bietet nur die Geburtsjahre für dieses Alter an. Ab 16 legt eine Person ein eigenes Profil an.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-21">
+<h3 class="question">21. Was sieht ein Kind, und was sieht der Erwachsene?</h3>
+<div class="answer" id="answer-21">
+<p>Auf seinen eigenen Bildschirmen sieht ein Kind Sterne und Token, ohne Serie, ohne Perzentil und ohne IQ-Wert, unabhängig vom Alter des Kindes, und die frühe IQ-Schätzung öffnet sich nur aus dem Profil des Erwachsenen. Die Seite eines Kindes zeigt seine eigene Konstellation, eine Schaltfläche zum Starten eines Tests, „Meine Belohnungen“ mit den Token des Kindes und die Geschicklichkeitsspiele, und jedes Ergebnis wird als bis zu drei Sterne mit freundlichen Worten gezeigt. Der Erwachsene sieht die Serie jedes Kindes auf der Seite Familie, und auf den Bildschirmen eines Kindes gibt es kein „Tag einfrieren“.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-22">
+<h3 class="question">22. Was ändert sich für ein Kind von 13 bis 15?</h3>
+<div class="answer" id="answer-22">
+<p>Bis 12 hat ein Fragentest acht Fragen, die für das Alter des Kindes geschrieben sind, und keine Uhr außer in Tempo. Ab 13 bekommt ein Kind die Fragen für Erwachsene, mit derselben Uhr wie ein Erwachsener. Der Ergebnisbildschirm bleibt der des Kindes, wie bei jedem Kinderprofil, mit bis zu drei Sternen und freundlichen Worten und ohne Perzentil, ohne IQ-Wert und ohne Serie.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-23">
+<h3 class="question">23. Kann ich den Spitznamen oder das Geburtsjahr eines Kindes ändern?</h3>
+<div class="answer" id="answer-23">
+<p>Ja. In Familie öffnet die Stift-Schaltfläche „Ändern“ auf der Karte des Kindes das Fenster, mit dem ein Kind hinzugefügt wird, ausgefüllt mit Spitzname und Geburtsjahr des Kindes, und mit dem Jahr muss das Kind zwischen 7 und 15 bleiben. Verlauf, Belohnungen und Token des Kindes bleiben erhalten, eine Änderung des Jahres gilt ab dem nächsten Test, und frühere Ergebnisse werden nicht neu berechnet. Während der Sitzung eines Kindes ist Familie nicht erreichbar, bis die Sitzung endet, wofür Face ID oder der Code des Geräteinhabers nötig ist.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-24">
+<h3 class="question">24. Wie endet die Sitzung eines Kindes?</h3>
+<div class="answer" id="answer-24">
+<p>Die Sitzung eines Kindes endet erst nach Face ID oder dem Code des Geräteinhabers, wonach die App fragt, wenn die Seite des Kindes verlassen wird, zum Beispiel durch Tippen auf einen Tab oder durch Zurückgehen. Auf einem iPhone ohne Code kann niemand geprüft werden, und die Sitzung endet dann ohne Prüfung.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-25">
+<h3 class="question">25. Was passiert, wenn die App während der Sitzung eines Kindes verlassen wird?</h3>
+<div class="answer" id="answer-25">
+<p>Beim Verlassen der App bleibt die Sitzung des Kindes bestehen, und sobald ENNORA im Hintergrund ist, zeigen der App-Umschalter, die Rückkehr und der nächste Start eine Abdeckung mit dem ENNORA-Logo, nicht die Seite des Kindes. Bei der Rückkehr wartet die Sitzung, wenn „Nach der Sitzung eines Kindes nach Face ID fragen“ in den Einstellungen eingeschaltet ist, unter einer Sperrseite, bis Face ID oder der Code des Geräteinhabers eingegeben ist, und dann geht dieselbe Sitzung weiter. Wurde ENNORA geschlossen, öffnet es sich nach derselben Prüfung im Profil des Erwachsenen. Die Einstellung ist standardmäßig eingeschaltet und erscheint in den Einstellungen, sobald ein Kinderprofil existiert; ist sie ausgeschaltet, wird nichts abgefragt.</p>
+</div>
+</div>
+<div class="item" data-category="children" id="question-26">
+<h3 class="question">26. Wie kann ich die Daten eines Kindes ansehen, herunterladen oder entfernen?</h3>
+<div class="answer" id="answer-26">
+<p>Die Daten eines Kindes bleiben auf dem iPhone des Elternteils. Die Download-Schaltfläche auf der Karte des Kindes in Familie erstellt eine PDF-Zusammenfassung und die vollständige Datendatei für dieses Kind. Wird das Kind aus Familie entfernt, werden seine Ergebnisse, seine Serie und seine Anfeuerungen sofort vom Telefon gelöscht, und das lässt sich nicht rückgängig machen.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="dexterity" aria-labelledby="category-dexterity">
+<h2 id="category-dexterity">Geschicklichkeitsspiele</h2>
+<div class="item" data-category="dexterity" id="question-27">
+<h3 class="question">27. Was ist Geschick?</h3>
+<div class="answer" id="answer-27">
+<p>Geschick misst das Zusammenspiel von Hand und Auge, mit ruhiger Kontrolle, Timing und Präzision, in kurzen Spielen. Es hat einen eigenen Punkt in der Konstellation und ein eigenes Perzentil, ist aber nie Teil der frühen IQ-Schätzung. Wenn deine Hände es unfair machen, kannst du „Geschick einbeziehen“ in den Einstellungen ausschalten, und das Thema verlässt dann die Trommel und die Konstellation.</p>
+</div>
+</div>
+<div class="item" data-category="dexterity" id="question-28">
+<h3 class="question">28. Was sind die Geschicklichkeitsspiele?</h3>
+<div class="answer" id="answer-28">
+<p>„Geschicklichkeitsspiele“ unter der Schaltfläche + in Heute öffnet eine Bibliothek von Spielen mit je zehn Leveln, auf drei Regalen: für alle, für Kinder und für Senioren. Gespielt wird in der Bibliothek zur Übung, und das Thema Geschick in Heute ist das, was für dein Profil zählt.</p>
+</div>
+</div>
+<div class="item" data-category="dexterity" id="question-29">
+<h3 class="question">29. Wer spielt bei den Geschicklichkeitsspielen?</h3>
+<div class="answer" id="answer-29">
+<p>Wenn das Konto Kinder hat, fragt die Bibliothek, wer spielt, und ein Kind spielt erst nach dem Häkchen des begleitenden Erwachsenen. Während ein Kind spielt, verlangt die Wahl des Erwachsenen oder eines anderen Kindes als Spieler zuerst Face ID oder den Code des Geräteinhabers.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="rewards" aria-labelledby="category-rewards">
+<h2 id="category-rewards">Belohnungen (Sterne, Token, Serien)</h2>
+<div class="item" data-category="rewards" id="question-30">
+<h3 class="question">30. Wie funktionieren Token?</h3>
+<div class="answer" id="answer-30">
+<p>Ein beendeter Test bringt Token, mehr mit mindestens 40 % richtigen Antworten, und Serien bringen Bonus-Token. Token können für Avatare, Stücke für Ennoras Garderobe, App-Symbole, einen zweiten Dreh der Trommel und eingefrorene Tage ausgegeben werden. Token werden in der App verdient und haben keinen Geldwert; sie können nicht gekauft, verkauft oder getauscht werden.</p>
+</div>
+</div>
+<div class="item" data-category="rewards" id="question-31">
+<h3 class="question">31. Was ist eine Serie, und wie funktioniert das Einfrieren eines Tages?</h3>
+<div class="answer" id="answer-31">
+<p>Deine Serie zählt die Tage in Folge, an denen du einen Test gemacht hast, und ein verpasster Tag im Monat hält sie am Leben. Mit „Tag einfrieren“ kannst du einen Tag im Voraus mit Token buchen, die zurückgelegt und nur genommen werden, wenn du an dem Tag keinen Test machst; ein kürzlich verpasster Tag kann auch eingefroren werden. Bis zu sieben Tage im Monat können eingefroren werden.</p>
+</div>
+</div>
+<div class="item" data-category="rewards" id="question-32">
+<h3 class="question">32. Bekommen Kinder Belohnungen?</h3>
+<div class="answer" id="answer-32">
+<p>Ja. Ein Kind verdient eigene Token, die sich über „Meine Belohnungen“ auf der Seite des Kindes öffnen und für Avatare und Stücke für Ennoras Garderobe ausgegeben werden können. Jedes Kind sieht außerdem bis zu drei Sterne nach jedem Test, und die Serie eines Kindes wird nur dem Erwachsenen gezeigt, auf der Seite Familie. Abzeichen werden verdient, nie gekauft.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="privacy-and-data" aria-labelledby="category-privacy-and-data">
+<h2 id="category-privacy-and-data">Datenschutz und Daten</h2>
+<div class="item" data-category="privacy-and-data" id="question-33">
+<h3 class="question">33. Wo werden meine Daten gespeichert?</h3>
+<div class="answer" id="answer-33">
+<p>ENNORA bewahrt dein Profil, deine Antworten und deine Ergebnisse im Speicher der App auf deinem iPhone auf, und in deiner iCloud- oder Computer-Sicherung, wenn du eine nutzt. Die App sendet nichts davon an ORA oder an andere, und sie hat keine Werbung, keine Analyse und kein Tracking; ihre Angabe im App Store lautet „Keine Daten erfasst“. ORA hat keine Kopie und kann deine Daten daher nicht wiederherstellen, wenn das Telefon verloren geht, auch wenn eine Sicherung des Telefons sie wiederherstellen kann.</p>
+</div>
+</div>
+<div class="item" data-category="privacy-and-data" id="question-34">
+<h3 class="question">34. Wie bekomme ich eine Kopie meiner Daten?</h3>
+<div class="answer" id="answer-34">
+<p>Nutze „Meine Daten herunterladen“ in den Einstellungen unter Konto. Das erstellt eine PDF-Zusammenfassung und eine vollständige Datendatei (JSON) und öffnet das Teilen-Menü, sodass du wählst, wohin die Dateien gehen. Solange ein Kinderprofil existiert, bestätigt zuerst ein Erwachsener mit Face ID oder dem Code.</p>
+</div>
+</div>
+<div class="item" data-category="privacy-and-data" id="question-35">
+<h3 class="question">35. Wie lösche ich meine Daten?</h3>
+<div class="answer" id="answer-35">
+<p>„Alles löschen“ in den Einstellungen unter Konto löscht dein Profil, deine Ergebnisse, Token und Einstellungen sofort vom Telefon, und das lässt sich nicht rückgängig machen; solange ein Kinderprofil existiert, bestätigt zuerst ein Erwachsener. Das Entfernen eines Kindes in Familie löscht die Daten dieses Kindes, und das Löschen der App löscht ebenfalls alles. Da ORA keine Kopie dieser Daten hat, kann ORA sie für dich weder löschen noch wiederherstellen. Für deine E-Mails an ORA und Feedback, das über TestFlight gesendet wurde, schreib an <a href="mailto:hello@ora.living" dir="ltr">hello@ora.living</a>, und ORA antwortet innerhalb eines Monats.</p>
+</div>
+</div>
+<div class="item" data-category="privacy-and-data" id="question-36">
+<h3 class="question">36. Welche Version der Nutzungsbedingungen und der Datenschutzerklärung gilt, und was passiert, wenn sie sich ändern?</h3>
+<div class="answer" id="answer-36">
+<p>Die Nutzungsbedingungen und die Datenschutzerklärung haben die Version 1.0, veröffentlicht am 1. Dezember 2026, und du kannst sie in der App unter Einstellungen, Konto, Rechtliches lesen, auch ohne Verbindung. Du akzeptierst sie, indem du bis zum Ende liest und auf „Ich akzeptiere die Nutzungsbedingungen und habe die Datenschutzerklärung gelesen“ tippst. Wenn eine neue Version kommt, zeigt die App sie beim Öffnen und bittet dich, sie bis zum Ende zu lesen und zu akzeptieren, bevor du weitermachst.</p>
+</div>
+</div>
+<div class="item" data-category="privacy-and-data" id="question-37">
+<h3 class="question">37. Was zeigt der App-Umschalter, wenn ENNORA im Hintergrund ist?</h3>
+<div class="answer" id="answer-37">
+<p>Wenn ENNORA in den Hintergrund geht, zum Beispiel wenn du zum Home-Bildschirm gehst oder eine andere App öffnest, legt es eine Abdeckung in der Hintergrundfarbe der App mit dem ENNORA-Logo über seinen Bildschirm. Der App-Umschalter, die Rückkehr in die App und der nächste Start zeigen dann diese Abdeckung, nicht die Seite eines Erwachsenen oder eines Kindes. Wenn du den App-Umschalter direkt aus ENNORA öffnest, ist die App noch nicht im Hintergrund, und ihre Karte zeigt den Bildschirm so, wie er ist.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="face-id-and-passcode" aria-labelledby="category-face-id-and-passcode">
+<h2 id="category-face-id-and-passcode">Face ID und Code</h2>
+<div class="item" data-category="face-id-and-passcode" id="question-38">
+<h3 class="question">38. Kann ich ENNORA mit Face ID sperren?</h3>
+<div class="answer" id="answer-38">
+<p>Ja. Schalte „Mit Face ID sperren“ in den Einstellungen unter Konto ein, und ENNORA fragt dann beim Start nach Face ID, Touch ID oder dem Code des iPhone. Die Prüfung macht dein iPhone; ENNORA bekommt nur ein Ja oder ein Nein und bekommt nie biometrische Daten.</p>
+</div>
+</div>
+<div class="item" data-category="face-id-and-passcode" id="question-39">
+<h3 class="question">39. Wann fragt ENNORA nach Face ID oder dem Code des Geräteinhabers?</h3>
+<div class="answer" id="answer-39">
+<p>Diese Prüfung wird nur verlangt, solange ein Kinderprofil existiert. Sie kommt, wenn die Sitzung eines Kindes endet, wenn du während der Sitzung eines Kindes in die App zurückkommst (wenn „Nach der Sitzung eines Kindes nach Face ID fragen“ eingeschaltet ist) und wenn bei den Geschicklichkeitsspielen der Spieler wechselt, während ein Kind spielt. Sie kommt auch vor „Meine Daten herunterladen“ und „Alles löschen“, sobald ein Kinderprofil existiert, egal wer die App nutzt.</p>
+</div>
+</div>
+<div class="item" data-category="face-id-and-passcode" id="question-40">
+<h3 class="question">40. Was ist, wenn mein iPhone keinen Code hat?</h3>
+<div class="answer" id="answer-40">
+<p>Die Prüfung nutzt Face ID, Touch ID oder den Code des iPhone selbst, daher kann ohne Code niemand geprüft werden. Die Sitzung eines Kindes endet dann ohne Prüfung, und eine Aktion, die einen Erwachsenen braucht, etwa „Meine Daten herunterladen“, solange ein Kinderprofil existiert, bittet dich, zuerst in den Einstellungen des iPhone einen Code festzulegen.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="beta" aria-labelledby="category-beta">
+<h2 id="category-beta">Beta und TestFlight</h2>
+<div class="item" data-category="beta" id="question-41">
+<h3 class="question">41. Ist ENNORA kostenlos?</h3>
+<div class="answer" id="answer-41">
+<p>Die aktuelle Version von ENNORA ist eine kostenlose Beta, und die Beta gibt es nur auf Einladung. Die Beta verkauft nichts und enthält keine Käufe.</p>
+</div>
+</div>
+<div class="item" data-category="beta" id="question-42">
+<h3 class="question">42. Wie sende ich während der Beta Feedback?</h3>
+<div class="answer" id="answer-42">
+<p>Mach in ENNORA ein Bildschirmfoto und teile es als Beta-Feedback, oder öffne die App TestFlight und wähle „Beta-Feedback senden“. TestFlight kann ORA außerdem Absturzberichte senden, und ORA bekommt keine anderen Daten aus der App. Du kannst auch an <a href="mailto:hello@ora.living" dir="ltr">hello@ora.living</a> schreiben.</p>
+</div>
+</div>
+<div class="item" data-category="beta" id="question-43">
+<h3 class="question">43. Bleiben meine Daten nach der Beta erhalten?</h3>
+<div class="answer" id="answer-43">
+<p>Eine Beta ist zum Testen da, daher kann sie Fehler enthalten, Funktionen können sich ändern oder wegfallen, und während der Beta erstellte Daten müssen eventuell zurückgesetzt werden. Deine Daten bleiben auf deinem iPhone, und „Meine Daten herunterladen“ gibt dir jederzeit eine Kopie.</p>
+</div>
+</div>
+<div class="item" data-category="beta" id="question-44">
+<h3 class="question">44. Auf welchen iPhones läuft ENNORA?</h3>
+<div class="answer" id="answer-44">
+<p>ENNORA ist für das iPhone gemacht und braucht iOS 18 oder neuer. Auf Android ist es noch nicht verfügbar.</p>
+</div>
+</div>
+</section>
+<section class="category" data-category="support" aria-labelledby="category-support">
+<h2 id="category-support">Support</h2>
+<div class="item" data-category="support" id="question-45">
+<h3 class="question">45. Wo finde ich Hilfe in der App?</h3>
+<div class="answer" id="answer-45">
+<p>Tippe in den Einstellungen auf „Hilfe“, die Zeile unter Konto. Die Seite Hilfe hat fünf Zeilen. „Hilfe und FAQ“ öffnet diese Fragen und Antworten in der Sprache der App, „Über ENNORA“ öffnet die Seite von ENNORA auf der Website von ORA LAB, und „Über ORA LAB“ öffnet die Website von ORA LAB, alle drei in einer Safari-Ansicht in ENNORA. „Geführte Tour wiederholen“ startet die Tour neu, und „An den Support schreiben“ öffnet eine Nachricht an ORA in Mail.</p>
+</div>
+</div>
+<div class="item" data-category="support" id="question-46">
+<h3 class="question">46. Wie erreiche ich ORA?</h3>
+<div class="answer" id="answer-46">
+<p>Schreib an <a href="mailto:hello@ora.living" dir="ltr">hello@ora.living</a>, oder nutze „An den Support schreiben“ in den Einstellungen unter Hilfe, was eine Nachricht an ORA in Mail öffnet; die Zeile Hilfe in den Einstellungen unter Konto und dann Rechtliches tut dasselbe. Die Support-Seite ist unter <a href="../../support/index.html" dir="ltr">www.ora.living/ennora/support/</a>. ORA liest jede Nachricht und antwortet per E-Mail.</p>
+</div>
+</div>
+<div class="item" data-category="support" id="question-47">
+<h3 class="question">47. Was sollte ich in eine Nachricht an den Support schreiben?</h3>
+<div class="answer" id="answer-47">
+<p>Bitte gib die Version von ENNORA an, die unten in den Einstellungen steht, dein iPhone-Modell und seine iOS-Version, was du gerade gemacht hast, was passiert ist und was du erwartet hast, und ein Bildschirmfoto, wenn du kannst. Bitte schick keine Testergebnisse oder Angaben zu einem Kind, außer ORA bittet darum.</p>
+</div>
+</div>
+</section>
+<p class="foot-line">Version 1.2 · 14. Dezember 2026 · <a href="../../support/index.html" hreflang="en">Support</a></p>
+</div>
+    </div>
+  </section>
+</main>
+<footer class="night" lang="en">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../../../index.html" aria-label="ORA home"><svg viewBox="58 30 160 162" aria-hidden="true"><path d="M67 118 L110 103 L110 190 L67 190 Z" fill="#C98C6A"/><path d="M116 80 L158 66 L158 190 L116 190 Z" fill="#94A1B1"/><path d="M165 58 L208 38 L208 190 L165 190 Z" fill="#C9A87E"/></svg><b>ORA</b></a>
+        <p>Odisho Residential Apartments. New, furnished and connected homes in Cyprus for professionals who work from anywhere.</p>
+      </div>
+      <div><p class="fh">Real estate</p><ul><li><a href="../../../index.html#lesdunes">Les Dunes</a></li><li><a href="../../../index.html#standard">The ORA standard</a></li><li><a href="../../../index.html#approach">Approach</a></li><li><a href="../../../index.html#oikos">Connected living · OIKOS</a></li></ul></div>
+      <div><p class="fh">ORA</p><ul><li><a href="../../../index.html#company">Company</a></li><li><a href="../../../index.html#partners">Partners</a></li><li><a href="../../../ora-lab/index.html">ORA LAB</a></li><li><a href="../../../index.html#contact">Contact</a></li><li><a href="../../../privacy/index.html">Privacy notice</a></li></ul></div>
+    </div>
+    <div class="legal mono"><span>ORA – Odisho Residential Apartments · Registered in Cyprus</span><span>© 2026 ORA · www.ora.living · release 2.6</span></div>
+  </div>
+</footer>
+<script src="../../../js/site.js"></script>
+<script src="../../../js/faq.js"></script>
+</body>
+</html>

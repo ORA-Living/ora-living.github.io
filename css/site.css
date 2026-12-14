@@ -549,3 +549,60 @@ dialog.zoom{width:min(980px,calc(100% - 28px))}
 :focus-visible{border-radius:0}
 @media (max-width:640px){.nf{min-height:0;align-content:start}}
 .page-hero .lede+.acts{margin-top:20px}
+
+/* ── 2.5: the design audit of 14 December 2026, structural changes ── */
+/* one line of links between the four ENNORA pages */
+:is(.ennora-legal,.ennora-faq) .doc-links{margin:4px 0 0}
+:is(.ennora-legal,.ennora-faq) .doc-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
+:is(.ennora-legal,.ennora-faq) .doc-links li{margin:0;display:flex;align-items:center}
+:is(.ennora-legal,.ennora-faq) .doc-links li+li::before{content:"\00B7";color:var(--muted);padding:0 10px}
+:is(.ennora-legal,.ennora-faq) .doc-links li a,:is(.ennora-legal,.ennora-faq) .doc-links li span{display:inline-flex;align-items:center;min-height:44px;padding:0;font:500 15px/1.3 var(--f-body)}
+:is(.ennora-legal,.ennora-faq) .doc-links li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+:is(.ennora-legal,.ennora-faq) .doc-links li a:hover{color:var(--terra)}
+:is(.ennora-legal,.ennora-faq) .doc-links [aria-current="page"]{color:var(--muted)}
+/* the website's own privacy notice, set like the ENNORA legal pages */
+.legal-band{padding-top:clamp(28px,4vw,56px)}
+.legal-doc{max-width:760px;margin-top:clamp(22px,3vw,36px);font-size:16.5px;line-height:1.65;color:var(--ink)}
+.legal-doc h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 8px}
+.legal-doc h2{font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:0;margin:44px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+.legal-doc p,.legal-doc li{margin:9px 0}
+.legal-doc .meta{color:var(--muted);margin:0 0 20px}
+.legal-doc .intro{color:var(--muted)}
+.legal-doc a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.legal-doc a:hover{color:var(--terra)}
+.legal-doc nav[aria-label="Contents"] ol{list-style:none;padding:0;margin:9px 0;columns:2;column-gap:32px}
+.legal-doc nav[aria-label="Contents"] li{margin:0}
+.legal-doc nav[aria-label="Contents"] li a{display:inline-block;padding-block:11px}
+.legal-doc [id]{scroll-margin-top:96px}
+@media (max-width:640px){.legal-doc nav[aria-label="Contents"] ol{columns:1}.legal-doc{font-size:16px}}
+/* the contents list: a button below 1100 px, a rail beside the text from 1100 px */
+:is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;min-height:48px;cursor:pointer;font:inherit;color:inherit}
+:is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle::after{content:"+";flex:none;font:400 22px/1 var(--f-mono);color:var(--muted)}
+:is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle[aria-expanded="true"]::after{content:"\2212"}
+@media (hover:hover){:is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle:hover{color:var(--terra)}}
+:is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:is(.ennora-legal,.legal-doc) nav.collapsible h2{padding-bottom:0}
+@media screen and (min-width:1100px){
+  .wrap :is(.ennora-legal,.legal-doc){max-width:1076px;padding-right:316px}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"]{float:right;width:260px;margin:0 -316px 0 0;position:sticky;top:96px;max-height:calc(100vh - 120px);overflow-y:auto;padding:2px 0 8px 20px;border-left:1px solid var(--line)}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2{font:500 11.5px/1.4 var(--f-mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;padding:0;border:0}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] ol{columns:1;margin:0;padding-left:22px;font-size:14.5px;line-height:1.35}
+  .legal-doc nav[aria-label="Contents"] ol{padding-left:0}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] li{margin:0;color:var(--muted)}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] li a{display:block;padding:6px 0;text-decoration:none;color:var(--ink)}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] li a:hover{color:var(--terra);text-decoration:underline;text-underline-offset:3px}
+}
+@media print{
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] ol[hidden]{display:block !important}
+  :is(.ennora-legal,.legal-doc) nav[aria-label="Contents"] h2 .contents-toggle::after{content:none}
+  :is(.ennora-legal,.ennora-faq) .doc-links{display:none}
+}
+/* the page shown for an address that does not exist: a short list of likely pages */
+.nf-lead{margin-top:30px;color:var(--ink);font-size:16.5px}
+.nf-links{list-style:none;margin:12px 0 0;padding:0;max-width:560px;border-top:1px solid var(--line)}
+.nf-links li{border-bottom:1px solid var(--line)}
+.nf-links a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font:400 19px/1.3 var(--f-display);color:var(--ink);text-decoration:none}
+.nf-links a .arr{color:var(--gold);transition:translate .3s var(--ease)}
+.nf-links a:hover{color:var(--terra)}
+.nf-links a:hover .arr{translate:3px 0}
+@media (prefers-reduced-motion:reduce){.nf-links a .arr{transition:none}}
