@@ -606,3 +606,11 @@ dialog.zoom{width:min(980px,calc(100% - 28px))}
 .nf-links a:hover{color:var(--terra)}
 .nf-links a:hover .arr{translate:3px 0}
 @media (prefers-reduced-motion:reduce){.nf-links a .arr{transition:none}}
+
+/* ── release 2.7 · ENNORA pages in ORA LAB's frame (body.lab-frame), from ORA LAB's own rules ── */
+.lab-frame .brand .lab{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.2em;color:#6B5130;border-inline-start:1px solid var(--line);padding-inline-start:12px;margin-inline-start:2px}
+.lab-frame .night .brand .lab{color:#C9A87E}
+.lab-frame .crumbs a{color:var(--muted)}
+@media (max-width:400px){.lab-frame .bar{gap:12px}.lab-frame .brand{gap:9px}.lab-frame .brand b{letter-spacing:.26em}.lab-frame .brand .lab{padding-inline-start:9px;letter-spacing:.16em}}
+:root[dir="rtl"] .lab-frame .brand{direction:ltr}
+:root[dir="rtl"] .lab-frame footer .brand{justify-content:flex-end}
